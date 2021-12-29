@@ -105,15 +105,15 @@
 | 0x009d | True Hard Break | Craft (Estelle) |
 | 0x009e | True Hurricane | Craft (Estelle) |
 | 0x009f |  |  |
-| 0x00a0 |  |  |
-| 0x00a1 |  |  |
-| 0x00a2 |  |  |
-| 0x00a3 |  |  |
-| 0x00a4 |  |  |
-| 0x00a5 |  |  |
-| 0x00a6 |  |  |
-| 0x00a7 |  |  |
-| 0x00a8 |  |  |
+| 0x00a0 | Dual Strike | Craft (Joshua) |
+| 0x00a1 | Flicker | Craft (Joshua) |
+| 0x00a2 | Cloak&Dagger | Craft (Joshua) |
+| 0x00a3 | Evil Eye | Craft (Joshua) |
+| 0x00a4 | Taunt | Craft (Joshua) |
+| 0x00a5 | True Dual Strike | Craft (Joshua) |
+| 0x00a6 | True Flicker | Craft (Joshua) |
+| 0x00a7 | True Cloak&Dagger | Craft (Joshua) |
+| 0x00a8 | Evil Eye EX | Craft (Joshua) |
 | 0x00a9 |  |  |
 | 0x00aa |  |  |
 | 0x00ab |  |  |
@@ -180,17 +180,17 @@
 | 0x00e8 | Wheel of Time | S-Craft (Estelle) |
 | 0x00e9 | True Pummel | S-Craft (Estelle) |
 | 0x00ea | True Barrage | S-Craft (Estelle) |
-| 0x00eb |  |  |
-| 0x00ec |  |  |
-| 0x00ed |  |  |
-| 0x00ee |  |  |
-| 0x00ef |  |  |
-| 0x00f0 |  |  |
+| 0x00eb | Sever | S-Craft (Joshua) |
+| 0x00ec | Black Fang | S-Craft (Joshua) |
+| 0x00ed | Phantom Raid | S-Craft (Joshua) |
+| 0x00ee | True Sever | S-Craft (Joshua) |
+| 0x00ef | True Black Fang | S-Craft (Joshua) |
+| 0x00f0 | Sadist Whip | S-Craft (Schera) |
 | 0x00f1 | Judgment Card | S-Craft (Schera) |
 | 0x00f2 |  |  |
 | 0x00f3 | Sadist Whip 2 | S-Craft (Schera) |
 | 0x00f4 |  |  |
-| 0x00f5 |  |  |
+| 0x00f5 | Howling Bullet | S-Craft (Olivier) |
 | 0x00f6 | Requiem Hearts | S-Craft (Olivier) |
 | 0x00f7 |  |  |
 | 0x00f8 | Howling Bullet 2 | S-Craft (Olivier) |
@@ -205,7 +205,7 @@
 | 0x0101 |  |  |
 | 0x0102 |  |  |
 | 0x0103 |  |  |
-| 0x0104 |  |  |
+| 0x0104 | Cannon Impulse | S-Craft (Tita) |
 | 0x0105 | Satellite Beam | S-Craft (Tita) |
 | 0x0106 |  |  |
 | 0x0107 | Cannon Impulse 2 | S-Craft (Tita) |
