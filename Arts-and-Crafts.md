@@ -165,15 +165,15 @@
 | 0x00d9 |  |  |
 | 0x00da |  |  |
 | 0x00db |  |  |
-| 0x00dc |  |  |
+| 0x00dc | Taunt | Craft (Zane) |
 | 0x00dd |  |  |
 | 0x00de |  |  |
 | 0x00df |  |  |
-| 0x00e0 |  |  |
+| 0x00e0 | Thunder God Kick | Craft (Zane) |
 | 0x00e1 |  |  |
-| 0x00e2 |  |  |
-| 0x00e3 |  |  |
-| 0x00e4 |  |  |
+| 0x00e2 | True Distend | Craft (Zane) |
+| 0x00e3 | True Composure | Craft (Zane) |
+| 0x00e4 | True Smite | Craft (Zane) |
 | 0x00e5 |  |  |
 | 0x00e6 | Pummel | S-Craft (Estelle) |
 | 0x00e7 | Barrage | S-Craft (Estelle) |
@@ -212,9 +212,9 @@
 | 0x0108 |  |  |
 | 0x0109 |  |  |
 | 0x010a |  |  |
-| 0x010b |  |  |
-| 0x010c |  |  |
-| 0x010d |  |  |
+| 0x010b | Wrath of Genbu | S-Craft (Zane) |
+| 0x010c | True Disable | S-Craft (Zane) |
+| 0x010d | True Aural Blast | S-Craft (Zane) |
 | 0x010e |  |  |
 | 0x010f |  |  |
 | 0x0110 |  |  |
