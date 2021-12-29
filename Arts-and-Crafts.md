@@ -150,10 +150,10 @@
 | 0x00ca |  |  |
 | 0x00cb |  |  |
 | 0x00cc |  |  |
-| 0x00cd |  |  |
-| 0x00ce |  |  |
-| 0x00cf |  |  |
-| 0x00d0 |  |  |
+| 0x00cd | Wild Rage 2 | Craft (Agate) |
+| 0x00ce | Flame Smash 2 | Craft (Agate) |
+| 0x00cf | Draguna Edge 2 | Craft (Agate) |
+| 0x00d0 | Spiral Edge 2 | Craft (Agate) |
 | 0x00d1 |  |  |
 | 0x00d2 |  |  |
 | 0x00d3 |  |  |
@@ -202,9 +202,9 @@
 | 0x00fe |  |  |
 | 0x00ff |  |  |
 | 0x0100 |  |  |
-| 0x0101 |  |  |
-| 0x0102 |  |  |
-| 0x0103 |  |  |
+| 0x0101 | Dragon Dive | S-Craft (Agate) |
+| 0x0102 | Beat Down 2 | S-Craft (Agate) |
+| 0x0103 | Final Break 2 | S-Craft (Agate) |
 | 0x0104 | Cannon Impulse | S-Craft (Tita) |
 | 0x0105 | Satellite Beam | S-Craft (Tita) |
 | 0x0106 |  |  |
