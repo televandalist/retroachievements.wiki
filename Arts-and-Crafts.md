@@ -215,12 +215,15 @@
 | 0x010b | Wrath of Genbu | S-Craft (Zane) |
 | 0x010c | True Disable | S-Craft (Zane) |
 | 0x010d | True Aural Blast | S-Craft (Zane) |
-| 0x010e |  |  |
+| 0x010e | Grail Sphere | S-Craft (Kevin) |
 | 0x010f |  |  |
 | 0x0110 |  |  |
 | 0x0110 | Piercing Wave | S-Craft (Anelace) |
 | 0x0111 | True Piercing Wave | S-Craft (Anelace) |
 | 0x0118 | Summon Lightning | S-Craft (Kurt) |
+| 0x0136 | Crossgear Rage | Craft (Kevin) |
+| 0x0137 | Sacred Breath | Craft (Kevin) |
+| 0x0138 | Sacrificial Arrow | Craft (Kevin) |
 | 0x0140 | Eight-Leaf Blitz | Craft (Anelace) |
 | 0x0141 | Swordwind Slash | Craft (Anelace) |
 | 0x0142 | Fallen Leaves | Craft (Anelace) |
