@@ -1,5 +1,3 @@
-### Arts and Crafts
-
 [Art Modifiers](#art-modifiers)<br>
 [Craft Modifiers](#craft-modifers)<br>
 
