@@ -1,7 +1,7 @@
 ### Arts and Crafts
 
-[Art Modifiers](#art-modifiers)
-[Craft Modifiers](#craft-modifers)
+[Art Modifiers](#art-modifiers)<br>
+[Craft Modifiers](#craft-modifers)<br>
 
 ### Art Modifiers
 
