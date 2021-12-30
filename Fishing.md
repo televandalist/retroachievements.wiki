@@ -1,11 +1,8 @@
-[Fishing Locations](#fishing-locations)
-[Bait Bitflags](#bait-bitflags)
-
+[Fishing Locations](#fishing-locations)<br>
+[Bait Bitflags](#bait-bitflags)<br>
 
 ### Fishing Locations
-
 For some reason, Map IDs related to fishing have separate values that are used in the Bracer Notebook. These are the "Location IDs" listed here:
-
 | Map ID      | Location ID | Location     |
 | :---        |    :----:   |          ---: |
 | 0x015f | 0x01 | Milch Road Pool |
