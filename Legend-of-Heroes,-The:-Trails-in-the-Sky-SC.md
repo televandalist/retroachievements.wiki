@@ -1,5 +1,5 @@
 * [Art Modifiers](#art-modifiers)<br>
-* [Craft Modifiers](#craft-modifers)<br>
+* [Craft Modifiers](#craft-modifiers)<br>
 * [Weapon Modifiers](#weapons)<br>
 * [Equipment Modifiers](#equipment)<br>
 * [Quartz](#quartz)<br>
