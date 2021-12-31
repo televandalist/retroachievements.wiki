@@ -230,6 +230,7 @@
 | 0x0110 |  |  |
 | 0x0110 | Piercing Wave | S-Craft (Anelace) |
 | 0x0111 | True Piercing Wave | S-Craft (Anelace) |
+| 0x0114 | Righteous Witness | S-Craft (Vander) |
 | 0x0118 | Summon Lightning | S-Craft (Kurt) |
 | 0x0136 | Crossgear Rage | Craft (Kevin) |
 | 0x0137 | Sacred Breath | Craft (Kevin) |
@@ -238,6 +239,10 @@
 | 0x0141 | Swordwind Slash | Craft (Anelace) |
 | 0x0142 | Fallen Leaves | Craft (Anelace) |
 | 0x0143 | Petal Dance | Craft (Anelace) |
+| 0x0154 | Ragna Bind | Craft (Vander) |
+| 0x0155 | Hound Gale | Craft (Vander) |
+| 0x0156 | Blade Dancer | Craft (Vander) |
+| 0x0157 | Mirage Edge | Craft (Vander) |
 | 0x0168 | Fangshu: Steel | Craft (Kurt) |
 | 0x0169 | Fangshu: Whitecaps | Craft (Kurt) |
 | 0x016a | Fangshu: Renewal | Craft (Kurt) |
