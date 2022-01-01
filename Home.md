@@ -89,6 +89,7 @@
 | 2021-10-06 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/048763.png) |[Velocity](https://retroachievements.org/game/2908) | PlayStation Portable | |
 | 2021-10-28 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/049632.png) |[PROTO DERE .NES](https://retroachievements.org/game/7260) | NES | Homebrew |
 | 2021-11-06 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/049947.png) |[Dracula Unleashed](https://retroachievements.org/game/10022) | Sega CD | |
+| 2022-01-01 |![badge](https://retroachievements.org/Images/051354.png) |[Legend of Heroes, The: Trails in the Sky SC](https://retroachievements.org/game/10481) | PlayStation Portable | |
 
 ### Collabs
 | Date | Badge | Title | Console | Notes |
