@@ -1,5 +1,40 @@
 Pointer used in battle: 0xa6d900<br><br>
 
+### General Battle Offsets
+
+| Description | Offset |
+|---|---|
+| Earth Sepith gained | +10A6388 |
+| Water Sepith gained | +10A638A |
+| Fire Sepith gained | +10A638C |
+| Wind Sepith gained | +10A638E |
+| Time Sepith gained | +10A6390 |
+| Space Sepith gained | +10A6392 |
+| Mirage Sepith gained | +10A6394 |
+| Item Gained | +10A6396 |
+| Item Gained Qty | +10A6398 |
+| Second Item Gained | +10A639A |
+| Second Item Gained Qty | +10A639C |
+| Third Item Gained | +10A639E |
+| Third Item Gained Qty | +10A63A0 |
+| Fourth Item Gained | +10A63A2 |
+| Fourth Item Gained Qty | +10A63A4 |
+| Number of Characters in Current Chain Craft | +10A7CE4 |
+| Position Doing Chain Craft | +10A7CE6 |
+| Position of Chain Craft Partner 1 | +10A7CE8 |
+| Position of Chain Craft Partner 2 | +10A7CEA |
+| Position of Chain Craft Partner 3 | +10A7CEC |
+| Turn Number of Current Battle | +10A7CF8 |
+| Enemy 1 ID | +10A7D8C |
+| Enemy 2 ID | +10A7D90 |
+| Enemy 3 ID | +10A7D94 |
+| Enemy 4 ID | +10A7D98 |
+| Enemy 5 ID | +10A7D9C |
+| Enemy 6 ID | +10A7Da0 |
+| Enemy 7 ID | +10A7Da4 |
+| Enemy 8 ID | +10A7Da8 |
+| Current Arts Being Cast | +10AB2CC |
+
 ### Party Positions (0x00-0x03)
 
 | Description | Party Position 1 Offset | Party Position 2 Offset | Party Position 3 Offset | Party Position 4 Offset |
