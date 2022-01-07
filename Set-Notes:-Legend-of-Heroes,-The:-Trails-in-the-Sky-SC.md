@@ -66,7 +66,7 @@
 | 0x0057 | Forte |  Fire |
 | 0x0058 | Saint |  Mirage |
 | 0x0059 | Zodiac | Mirage |
-| 0x005a | A-Crest |  Earth |
+| 0x005a | A-Crest | Earth |
 | 0x005b | La Crest |  Earth |
 | 0x005c | La Forte |  Fire |
 | 0x005f | Clock Up |  Time |
