@@ -126,8 +126,8 @@
 | 0x00a7 | True Cloak&Dagger | Craft (Joshua) |
 | 0x00a8 | Evil Eye EX | Craft (Joshua) |
 | 0x00a9 |  |  |
-| 0x00aa |  |  |
-| 0x00ab |  |  |
+| 0x00aa | | |
+| 0x00ab | | |
 | 0x00ac | Heaven's Kiss | Craft (Schera) |
 | 0x00ad |  |  |
 | 0x00ae |  |  |
