@@ -14,6 +14,7 @@
 * [Orbment Slot Status Modifiers](#orbment-slot-status-modifiers)<br>
 * [Battle Placement Modifiers](#battle-placement-modifiers)<br>
 * [Casino Offsets](#casino-offsets)<br>
+* [Enemy IDs](#enemy-ids)<br>
 
 ### Art Modifiers
 | Value      | Name | Type     |
@@ -1477,3 +1478,43 @@ In the fishing guide, each fish has a section that lists which type of bait was 
 | 0xbc5d1c | +0x10001d4 | Blackjack Result - Pre-game | 0x0b |
 | 0xbc5d1c | +0x11947c8 | Blackjack - Number of cards in opponent's hand | Various |
 | 0xbc5d1c | +0x11947d0 | Blackjack - Current sum of opponent's hand | Various |
+
+### Enemy IDs
+(very incomplete!)
+| Enemy ID | Enemy Name | Chapter |
+|---|---|---|
+| 0x00f5 | Kurt (Prologue) | Prologue |
+| 0x00f9 | Raven | Chapter 1 |
+| 0x00fa | Raven | Chapter 1 |
+| 0x00fb | Raven | Chapter 1 |
+| 0x01db | Shining Pom | Prologue |
+| 0x0231 | Abyss Worms | Chapter 2 |
+| 0x0232 | Mouki | Chapter 1 |
+| 0x023f | Parasite Prima | Chapter 2 |
+| 0x0256 | Puppet Fragger | Chapter 1 |
+| 0x0267 | Storm Bringer | Chapter 1 |
+| 0x02a6 | Jaeger (Fortress Boss) | Prologue |
+| 0x02a7 | Jaeger Woman | Prologue |
+| 0x02e1 | Jaeger (Prologue) | Prologue |
+| 0x02f0 | Gilbert | Chapter 5 |
+| 0x0391 | Vogel 235 | Chapter 8 |
+| 0x0393 | Gilbert | Chapter 8 |
+| 0x245 | Leor Gun-EZ | Finale |
+| 0x25b | Riot Arms | Finale |
+| 0x25c | Combat Shell | Finale |
+| 0x269 | Orgueille | Chapter 3 |
+| 0x26c | Angel Weissman (Final) | Finale |
+| 0x26d | Angel Weissman 2nd | Finale |
+| 0x29e | Weissman | Finale |
+| 0x29f | Doppelganger |  |
+| 0x2c8 | Pater-Mater | Finale |
+| 0x32b | Greed Looper | Finale |
+| 0x32d | Alpha Omega | Finale |
+| 0x351 | Vogel 235 | Finale |
+| 0x358 | Gilbert | Finale |
+| 0x35f | Bleublanc | Finale |
+| 0x361 | Walter | Finale |
+| 0x363 | Luciola | Finale |
+| 0x367 | Renne | Finale |
+| 0x369 | Angel Weissman | Finale |
+| 0xe8 | Kanone | Chapter 3 |
