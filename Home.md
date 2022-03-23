@@ -90,6 +90,13 @@
 | 2021-10-28 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/049632.png) |[PROTO DERE .NES](https://retroachievements.org/game/7260) | NES | Homebrew |
 | 2021-11-06 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/049947.png) |[Dracula Unleashed](https://retroachievements.org/game/10022) | Sega CD | |
 | 2022-01-01 |![badge](https://retroachievements.org/Images/051354.png) |[Legend of Heroes, The: Trails in the Sky SC](https://retroachievements.org/game/10481) | PlayStation Portable | |
+| 2022-02-12 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/051120.png) |[Typing of the Dead, The](https://retroachievements.org/game/3441) | Dreamcast | |
+| 2022-02-12 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/053057.png) |[Super Puzzle Fighter II X for Matching Service](https://retroachievements.org/game/8529) | Dreamcast | |
+| 2022-02-18 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/053147.png) |[Ys vs. Sora no Kiseki: Alternative Saga](https://retroachievements.org/game/3725) | PlayStation Portable | |
+| 2022-02-22 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/053768.png) |[Mega Man 2 [Subset - Bonus]](https://retroachievements.org/game/6900) | NES | |
+| 2022-02-25 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/053660.png) |[(Unlicensed) Mega Man 2](https://retroachievements.org/game/18611) | PC Engine | |
+| 2022-02-25 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/053667.png) |[(Unlicensed) Mega Man 2 [Subset - Bonus]](https://retroachievements.org/game/18643) | PC Engine | |
+| 2022-02-25 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/054127.png) |Sorcery+](https://retroachievements.org/game/9737) | Amstrad CPC | |
 
 ### Collabs
 | Date | Badge | Title | Console | Notes |
@@ -103,6 +110,8 @@
 | 2020-01-29 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/049693.png) |[Final Fantasy VIII](https://retroachievements.org/game/11270) | PlayStation | |
 | 2020-12-08 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/025987.png) |[Janked Up Mario Party 1/2](https://retroachievements.org/game/8272) | SNES | Hack |
 | 2021-07-24 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/048286.png) |[Policenauts](https://retroachievements.org/game/14051) | PlayStation | English-Patched |
+| 2022-01-30 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/051955.png) |[RoboCop](https://retroachievements.org/game/12366) | Arcade |  |
+| 2022-02-12 |![badge](https://s3-eu-west-1.amazonaws.com/i.retroachievements.org/Images/052747.png) |[Soulcalibur](https://retroachievements.org/game/3395) | Dreamcast |  |
 
 ### Revisions
 | Date | Badge | Title | Console | Notes |
