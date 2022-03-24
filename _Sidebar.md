@@ -2,7 +2,7 @@
 
 ## General
 [Home](home)<br>
-[What Is a Tele and What Does It Do?](What-Is-a-Tele-and-What-Does-It-Do?)<br>
+[What Is a Tele and What Does It Do?](What-Is-a-Tele-and-What-Does-It-Do%3F)<br>
 
 ## Set Notes
 [Deja Vu](deja-vu)<br>
