@@ -1,2 +1,2 @@
-[Home](home)
-[Set Notes: Deja Vu](Set-Notes:-Deja-Vu)
+[Home](home)<br>
+[Set Notes: Deja Vu](set-notes-deja-vu)
