@@ -1,2 +1,1 @@
-wat
-ayyy
+[Home](home)
