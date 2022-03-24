@@ -5,6 +5,6 @@
 [What Is a Tele and What Does It Do?](What-Is-a-Tele-and-What-Does-It-Do?)<br>
 
 ## Set Notes
-[Deja Vu](deja-vu)
-[Trails in the Sky FC](Trails-in-the-Sky-FC)
-[Trails in the Sky SC](Trails-in-the-Sky-SC)
+[Deja Vu](deja-vu)<br>
+[Trails in the Sky FC](Trails-in-the-Sky-FC)<br>
+[Trails in the Sky SC](Trails-in-the-Sky-SC)<br>
