@@ -16,6 +16,9 @@
 * [Casino Offsets](#casino-offsets)<br>
 * [Enemy IDs](#enemy-ids)<br>
 * [General Battle Offsets](#general-battle-offsets)
+* [Party Positions (0x00-0x03)](#party-positions-(0x00-0x03))
+* [NPC Positions (0x04-0x07)](#npc-positions-(0x04-0x07))
+* [Enemy Positions (0x08-0x0F)](#enemy-positions-(0x08-0x0f))
 
 ### Art Modifiers
 | Value      | Name | Type     |
