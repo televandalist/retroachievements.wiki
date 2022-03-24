@@ -16,9 +16,9 @@
 * [Casino Offsets](#casino-offsets)<br>
 * [Enemy IDs](#enemy-ids)<br>
 * [General Battle Offsets](#general-battle-offsets)
-* [Party Positions (0x00-0x03)](#party-positions-(0x00-0x03))
-* [NPC Positions (0x04-0x07)](#npc-positions-(0x04-0x07))
-* [Enemy Positions (0x08-0x0F)](#enemy-positions-(0x08-0x0f))
+* [Party Positions (0x00-0x03)](#party-positions)
+* [NPC Positions (0x04-0x07)](#npc-positions)
+* [Enemy Positions (0x08-0x0F)](#enemy-positions)
 
 ### Art Modifiers
 | Value      | Name | Type     |
@@ -1562,7 +1562,8 @@ Pointer used in battle: 0xa6d900<br><br>
 | Enemy 8 ID | +10A7Da8 |
 | Current Arts Being Cast | +10AB2CC |
 
-### Party Positions (0x00-0x03)
+### Party Positions
+(0x00-0x03)
 
 | Description | Party Position 1 Offset | Party Position 2 Offset | Party Position 3 Offset | Party Position 4 Offset |
 |---|---|---|---|---|
@@ -1599,7 +1600,9 @@ Pointer used in battle: 0xa6d900<br><br>
 | Status Effect<br><sub>bit0 - STR Up<br>bit1 - STR Down<br>bit2 - DEF Up<br>bit3 - DEF up<br>bit4 - SPD up<br>bit5 - SPD down<br>bit6 - ADF up<br>bit7 - ADF down</sub>| +1004D7A | +100717E | +1009582 | +100B986 |
 | Status Effect<br><sub>bit0 - AGL up<br>bit1 - AGL down<br>bit2 - Immunity<br>bit3 - Suspension<br>bit4 - Morph<br>bit7 - K.O.</sub>| +1004D7B | +100717F | +1009583 | +100B987 |
 
-### NPC Positions (0x04-0x07)
+### NPC Positions
+(0x04-0x07)
+
 | Description | NPC Position 1 Offset | NPC Position 2 Offset | NPC Position 3 Offset | NPC Position 4 Offset |
 |---|---|---|---|---|
 | Current Action<br><sub>0x02 - Moving<br>0x03 - Getting Hit<br>0x05 - Attacking<br>0x06 - Preparing to cast arts<br>0x07 - Casting arts<br>0x08 - Preparing to use Craft<br>0x09 - Using craft<br>0x0a - S-Craft<br>0x0b - Using item<br>0x0c - Knocked Out/Killed<br>0x0d - Self-Destruct<br>0x0e - Chain Craft<br>0x15 - Fleeing from battle<br>0x18 - Ending turn</sub> | +100DC60 |	1010064 |	1012468 | +101486C |
@@ -1635,7 +1638,8 @@ Pointer used in battle: 0xa6d900<br><br>
 | Status Effect<br><sub>bit0 - STR Up<br>bit1 - STR Down<br>bit2 - DEF Up<br>bit3 - DEF up<br>bit4 - SPD up<br>bit5 - SPD down<br>bit6 - ADF up<br>bit7 - ADF down</sub>| +100DD8A | +101018E | +1012592 | +1014996 |
 | Status Effect<br><sub>bit0 - AGL up<br>bit1 - AGL down<br>bit2 - Immunity<br>bit3 - Suspension<br>bit4 - Morph<br>bit7 - K.O.</sub>| +100DD8B | +101018F | +1012593 | +1014997 |
 
-### Enemy Positions (0x08-0x0F)
+### Enemy Positions
+(0x08-0x0F)
 
 | Description | Enemy Position 1 Offset | Enemy Position 2 Offset | Enemy Position 3 Offset | Enemy Position 4 Offset | Enemy Position 5 Offset | Enemy Position 6 Offset | Enemy Position 7 Offset | Enemy Position 8 Offset |
 |---|---|---|---|---|---|---|---|---|
