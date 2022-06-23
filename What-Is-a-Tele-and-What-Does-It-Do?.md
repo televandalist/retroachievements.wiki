@@ -10,13 +10,6 @@
 - Publish a Supergrafx set
 - Publish an Amstrad CPC set
 
-### Neverending Tasks
-- Overhaul of RADocs with focus on Achievement Development documentation
-- Entry and hash management
-
-### To-Do
-- Put together the cheat team... finally...
-
 ### Finished Tasks
 - Suggested jr-dev channel on Discord server to cut down on the... noise. 
 - Posted bounties to fix PC Engine CD and Sega CD memory exposure, which were both paid out to [negativeExponent](https://retroachievements.org/user/negativeExponent).
