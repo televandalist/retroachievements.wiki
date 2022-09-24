@@ -4,20 +4,20 @@
 - Reach 7000 achievements published [5540/7000]
 - Reclaim the "PC Engine Guy" crown that hardt rightfully stole from me [17/19]
 - ~Publish a Dreamcast set~
-- Publish a PC-FX set
+- ~Publish a PC-FX set~
 - Publish a 3DO set
 - Publish a Famicom Disk System set
 - Publish a Supergrafx set
-- Publish an Amstrad CPC set
+- ~Publish an Amstrad CPC set~
 
 ### Finished Tasks
-- Suggested jr-dev channel on Discord server to cut down on the... noise. 
+- Suggested jr-dev channel on Discord server to cut down on the noise. 
 - Posted bounties to fix PC Engine CD and Sega CD memory exposure, which were both paid out to [negativeExponent](https://retroachievements.org/user/negativeExponent).
 - Started Cheevo Workshop... and closed it. 
 - Handled PS1, Saturn, Sega CD, 32X, Pokemon Mini, WonderSwan, and Jaguar RAweb-PRs and announcements.
 - Introduced the Reroll option in Achievement of the Week and everyone hates me for it.
 - Redid site navigation bar set-up and various other website tweaks (with Luchaos)
-- Added WonderSwan support, kinda, with review and help from Euclide and Jamiras.
+- Added WonderSwan support, kinda, with reviews and help from Euclide and Jamiras.
 - Brought MrOwnership onto staff.
 - Brought LootusMaximus onto staff.
 - Brought wilhitewarrior onto staff. 
@@ -42,10 +42,11 @@
 - Brought CobaltZeroni onto staff.
 - Coordinated and managed the Dreamcast rollout.
 - Started the [RAPatches repo](https://github.com/RetroAchievements/RAPatches)
-- Co-hosted The Unwanted from Month 7 to Month 18. Sole host as of Month 19. 
+- Co-hosted The Unwanted from Month 7 onward. 
 - Pitched and started the QA "Auction House"
 - Coordinated and managed the Amstrad CPC rollout.
-
+- Coordinated and managed the PS2 rollout as part of a team.
+- Moved PC Engine CD to its own console ID.
 
 ### DevQuests 
 - [DevQuest 004] Veteran Developer
