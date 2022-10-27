@@ -1,14 +1,4 @@
-### 2022 Development Goals
-- ~Reach 100 sets as majority developer [100/100]~
-- ~Pass Salsa [5461/5404]~
-- Reach 7000 achievements published [5540/7000]
-- Reclaim the "PC Engine Guy" crown that hardt rightfully stole from me [17/19]
-- ~Publish a Dreamcast set~
-- ~Publish a PC-FX set~
-- Publish a 3DO set
-- Publish a Famicom Disk System set
-- Publish a Supergrafx set
-- ~Publish an Amstrad CPC set~
+
 
 ### Finished Tasks
 - Suggested jr-dev channel on Discord server to cut down on the noise. 
