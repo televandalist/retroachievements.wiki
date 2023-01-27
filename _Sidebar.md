@@ -32,23 +32,23 @@
 [Dragon Wang](Dragon-Wang)<br>
 [Equinox](Equinox)<br>
 [Euchre](Euchre)<br>
-[Fan Fun](Fan Fun)<br>
+[Fan Fun](Fan-Fun)<br>
 [Faselei!](Faselei)<br>
 [Final Fantasy VI](Final-Fantasy-VI)<br>
 [Final Fantasy VIII](Final-Fantasy-VIII)<br>
 [Fire Emblem: Mystery of the Emblem](Fire-Emblem-Mystery-of-the-Emblem)<br>
-[Fire Emblem: The Sacred Stones](Fire-Emblem:-The-Sacred-Stones)<br>
+[Fire Emblem: The Sacred Stones](Fire-Emblem-The-Sacred-Stones)<br>
 [G.I. Joe: A Real American Hero](GI-Joe-Real-American-Hero)<br>
 [Galaxian](Galaxian)<br>
 [Global Defence Force](Global-Defence-Force)<br>
 [GoldenEye 007](GoldenEye-007)<br>
 [Halloween](Halloween)<br>
-[Holy Diver](Holy Diver)<br>
+[Holy Diver](Holy-Diver)<br>
 [I HATE YOU (SMW Hack)](I-HATE-YOU)<br>
 [Innsmouth no Yakata](Innsmouth-no-Yakata)<br>
 [Jack Bros.](Jack-Bros)<br>
 [Judgement Silversword: Rebirth Edition](Judgement-Silversword)<br>
-[Kid Chameleon](Kid Chameleon)<br>
+[Kid Chameleon](Kid-Chameleon)<br>
 [King of Demons | Majuuou (Subset - Bonus)](King-of-Demons-Bonus)<br>
 [Klax](Klax)<br>
 [Last Imperial Prince](Last-Imperial-Prince)<br>
@@ -100,7 +100,7 @@
 [Shin Megami Tensei if...](Shin-Megami-Tensei-if)<br>
 [Silent Hill](Silent-Hill)<br>
 [Silent Hill 4: The Room](Silent-Hill-4)<br>
-[Single-Ennead](Single Ennead)<br>
+[Single Ennead](Single-Ennead)<br>
 [Snatcher](Snatcher)<br>
 [Sorcery+](Sorcery-Plus)<br>
 [Soulcalibur](Soulcalibur)<br>
@@ -118,7 +118,7 @@
 [Suikogaiden Vol. 1](Suikogaiden-Vol-1)<br>
 [Suikogaiden Vol. 2](Suikogaiden-Vol-2)<br>
 [Super Buster Bros. | Super Pang](Super-Buster-Bros)<br>
-[Super Pang](Super Pang)<br>
+[Super Pang (Supervision)](Super-Pang-WSV)<br>
 [Sylphia](Sylphia)<br>
 [Tales of Destiny](Tales-of-Destiny)<br>
 [Telenet Music Box](Telenet-Music-Box)<br>
