@@ -11,7 +11,7 @@
 - Brought MrOwnership onto staff.
 - Brought LootusMaximus onto staff.
 - Brought wilhitewarrior onto staff. 
-- Merged revisions, resocres, and icon-gauntlet. Made opt-in rather than dev-only. This backfired and was reverted.
+- Merged revisions, rescores, and icon-gauntlet. Made opt-in rather than dev-only. This backfired and was reverted.
 - Made the [Junior Developer Graduate](https://retroachievements.org/game/3046) badge.
 - Started and maintained the hub project - delegated to SporyTike, then Infernox... now it's kind of its own thing.
 - Started and maintained RA RnR - delegated to Searo, then Hotscrock, then HolyShinx, then back to Hotscrock.
