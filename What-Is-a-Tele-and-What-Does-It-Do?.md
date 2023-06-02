@@ -6,7 +6,6 @@
 - Started Cheevo Workshop... and closed it. 
 - Handled PS1, Saturn, Sega CD, 32X, Pokemon Mini, WonderSwan, and Jaguar RAweb-PRs and announcements.
 - Introduced the Reroll option in Achievement of the Week and everyone hates me for it.
-- Redid site navigation bar set-up and various other website tweaks (with Luchaos)
 - Added WonderSwan support, kinda, with reviews and help from Euclide and Jamiras.
 - Brought MrOwnership onto staff.
 - Brought LootusMaximus onto staff.
@@ -31,12 +30,14 @@
 - Coordinated and managed the PSP rollout. 
 - Brought CobaltZeroni onto staff.
 - Coordinated and managed the Dreamcast rollout.
-- Started the [RAPatches repo](https://github.com/RetroAchievements/RAPatches)
-- Co-hosted The Unwanted from Month 7 onward. 
+- Started and continuing to maintain the [RAPatches repo](https://github.com/RetroAchievements/RAPatches)
+- Co-hosted The Unwanted from Month 7 onward. I mostly just do the monthly promo images now.
 - Pitched and started the QA "Auction House"
 - Coordinated and managed the Amstrad CPC rollout.
 - Coordinated and managed the PS2 rollout as part of a team.
 - Moved PC Engine CD to its own console ID.
+- Coordinated and managed the WinArcadia rollout.
+- Started DevJam.
 
 ### DevQuests 
 - [DevQuest 004] Veteran Developer
