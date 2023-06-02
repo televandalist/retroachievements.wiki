@@ -1,6 +1,6 @@
 
 
-### Finished Tasks
+### Stuff That Was My Fault
 - Suggested jr-dev channel on Discord server to cut down on the noise. 
 - Posted bounties to fix PC Engine CD and Sega CD memory exposure, which were both paid out to [negativeExponent](https://retroachievements.org/user/negativeExponent).
 - Started Cheevo Workshop... and closed it. 
