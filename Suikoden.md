@@ -273,6 +273,8 @@
 | 0xB1 | Blue Print |
 | 0xB2 | Copper Axe |
 | 0xB3 | Mathiu's Letter |
+| 0xB4 | Darkness Crystal<br>*Saturn Exclusive* |
+| 0xB5 | Silver Armor<br>*Saturn Exclusive* |
 
 ### Runes
 | Value | Description|
@@ -311,6 +313,7 @@
 | 0x1F | Thunder Rune |
 | 0x20 | ? |
 | 0x21 | True Holy Rune |
+| 0x22 | Darkness Rune<br>*Saturn Exclusive* |
 
 ### Status Effects
 | Value | Description|
