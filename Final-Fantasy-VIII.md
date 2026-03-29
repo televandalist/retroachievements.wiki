@@ -300,3 +300,121 @@
 
 - [General Caraway](597638)
 <img width="320" height="224" alt="- 597638 - 0xe5 - Delling City - General Caraway" src="https://github.com/user-attachments/assets/cd4953e1-f8ac-4756-addc-f02882469f45" />
+
+**Galbadia D-District Prison**
+- [Floor 5 Prisoner](597635)
+<img width="320" height="224" alt="- 597635 - 0x29 - Galbadian Prison - Floor 5 Prisoner" src="https://github.com/user-attachments/assets/f83ec670-6227-4d5a-bdc6-fb838fbf0cb1" />
+
+- [Floor 10 Prisoner](597636)
+
+- [Floor 11 Prisoner](597637)
+
+
+**Fisherman's Horizon**
+- [Master Fisherman](597647)
+
+- [Familiar Face #3](597648)
+
+- [Grease Monkey](597649)
+
+- [Kid near cats](597650)
+
+- [Martine](597651)
+
+- [Mayor Dobe](597652)
+
+- [Flo](597653)
+
+**Winhill**
+- [Man sitting on a bench](597659)
+- [Little girl](597664)
+- [Man with the missing vase](597660)
+- [Woman on 2F of the pub](597661)
+- [Old man](597662)
+- [Hotel owner](597976)
+  - Interact with the front desk/cash register to make them appear
+- [Garden student](597663)
+
+**Shumi Village**
+- [Draw point Shumi #1](597665)
+- [Draw point Shumi #2](597666)
+- [Draw point Shumi #3](597667)
+  - Weirdly shares an ID with the elder.
+- [Villager outside](597669)
+- [Elder](597668)
+- [Attendant](597673)
+- [Artisan](597670)
+- [Sculptor](597672)
+- [Sculptor's assistant](597671)
+
+**Forest of Solitude**
+- [Chocoboy](597674)
+  - Doesn't seem like you can play against him after you get a Chocobo there.
+
+**Trabia Garden, Sort Of...**
+- [Guy behind the fountain](597678)
+- [BlahZzz](597679)
+- [Person reading a book](597680)
+- [Tech squad guy in green](597681)
+- [Really Peeved](597682)
+- [Just Like Basketball](597683)
+- [Do I Hear a Challenge?](597684)
+- [Male student](597685)
+- [Selphie's Friend](597686)
+- [Girl at basketball court](597687)
+- [Kid at basketball court](597688)
+
+**Edea's House/Orphanage**
+- [Edea](597690)
+- [Cid](597691)
+
+**Seaside Station**
+- [Old man](597692)
+
+**Esthar**
+- [Odine](597693)
+- [First Presidential Aide](597694A)
+  - [He also appears here](597694B)
+- [Bored guard in the palace](597695)
+- [Guard in front of palace](597713)
+- [Aide in front of the palace](597696)
+- [Aide east of the palace](597710)
+- [Aide west of the palace](597697)
+- [Aide near the dog](597698)
+- [Guard on an overpass](597699)
+- [Aide on an overpass](597700)
+- [Aide near the entrance](597701)
+- [Guard near the entrance](597702)
+- [Guard in the mall](597703)
+- [Another guard](597704)
+- [Aide walking near the mall](597705)
+- [Guard near Odine's lab](597706)
+- [Odine's assistant](597707)
+- [Aide near a save point](597708)
+- [Guard near the airstation](597709)
+- [Another Aide...](597711)
+- [Highway Aide](597712)
+- [New guard](597719)
+- [Laguna](597720)
+
+**Lunar Gate**
+- [The guard outside](597714)
+  - You need to try to play cards with him a few times before he caves in.
+
+**Lunar Base**
+- [Medical staff](597715)
+- [Piet](597716)
+  - Appears later at the crash site
+- [Operator](597717)
+  - Appears later at Lunar Gate
+- [Ellone](597718)
+
+**Ragnarok**
+- [Jack](597721)
+- [Club](597722)
+- [Heart/Xu](597723)
+- [Princess Diamond](597724)
+- [Joker](597725)
+- [Spade](597726)
+- [Master King/Quistis](597727)
+  - Needs to be in your party
