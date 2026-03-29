@@ -110,7 +110,7 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 - [Female student in classroom](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597623.png)
 - [Guard at the skating/hockey rink](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597624.png)
 - [Young student that comes down the stairs](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597625.png)
-- [Trabian student in locker room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597526.png)
+- [Trabian student in locker room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597626.png)
 
 
 ## Deling City
