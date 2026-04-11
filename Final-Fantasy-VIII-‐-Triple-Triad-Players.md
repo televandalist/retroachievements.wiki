@@ -222,27 +222,23 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 - [New guard](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597719.png)
 - [Laguna](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597720.png)
 
-## Lunar Gate
-
-- [The guard outside](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597714.png)
-  - You need to try to play cards with him a few times before he caves in.
-
 ## Lunar Base
 
-- [Medical staff](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597715.png)
-- [Piet](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597716.png)
-  - Appears later at the crash site
-- [Operator](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597717.png)
-  - Appears later at Lunar Gate
-- [Ellone](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597718.png)
+| ID     | Opponent       | Location            |
+| :---:   |    :----:      | :---    |
+| 0x1c   | Medical Staff  | [Medical Staff](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597715.png)     |
+| 0x1d   | Operator       | [Control Room<br>- Appears later at Lunar Gate](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597717.png)            |
+| 0xd9   | Piet           | [Lunar Base - Can't miss 'em<br>- Appears later at Crash Site](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597716.png)         |
+| 0xe0   | Ellone         | [Lunar Base - Upstairs in her room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597718.png)<br>- Make sure you play against her in TT before actually talking to her  |
 
 ## Ragnarok
 
-- [Jack](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597721.png)
-- [Club](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597722.png)
-- [Heart/Xu](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597723.png)
-- [Princess Diamond](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597724.png)
-- [Joker](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597725.png)
-- [Spade](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597726.png)
-- [Master King/Quistis](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597727.png)
-  - Needs to be in your party
+| ID     | Opponent                 | Location     |
+| :---:   |    :----:                | :---  |
+| 0x82   | Jack                     | [Ragnarok on Disc 4](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597721.png)  |
+| 0x85   | Club                     | [Ragnarok on Disc 4](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597722.png)  |
+| 0xd3   | Heart/Xu                 | [Ragnarok on Disc 4](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597723.png)  |
+| 0x87   | Princess Diamond         | [Ragnarok on Disc 4](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597724.png)  |
+| 0xd5   | Joker                    | [Ragnarok on Disc 4](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597725.png)  |
+| 0x86   | Spade                    | [Ragnarok on Disc 4](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597726.png)  |
+| 0xca   | Master King/Quistis      | [Ragnarok on Disc 4<br>- Must be in your party](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597727.png) |
