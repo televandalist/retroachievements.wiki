@@ -145,14 +145,17 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 
 ## Winhill
 
-- [Man sitting on a bench](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597659.png)
-- [Little girl](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597664.png)
-- [Man with the missing vase](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597660.png)
-- [Woman on 2F of the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597661.png)
-- [Old man](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597662.png)
-- [Hotel owner](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597976.png)
-  - Interact with the front desk/cash register to make them appear
-- [Garden student](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597663.png)
+| ID     | Opponent       | Location            |
+| :---:     |    :----:      | :---    |
+| 0x5a | Bench Man      | [Sitting on a bench](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597659.png) |
+| 0x99 | Little girl    | [Standing around](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597664.png) |
+| 0x5b | Vase Man       | [Northern building](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597660.png) |
+| 0x5c | "Not Raine"    | [2F of the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597661.png) |
+| 0x5e | Old Man        | [Residence](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597662.png) |
+| 0x5d | Hotel Owner    | [Hotel after examining cash register](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597976.png) |
+| 0x5f | Garden Student | [Outside hotel](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597663.png) |
+| 0x59 | Shop Owner     | Use the shop. Playing a game is an option. |
+| 0x60 | ???            | Missing Person |
 
 ## Shumi Village
 
@@ -196,6 +199,8 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | :---:     |    :----:      | :---    |
 | 0x78 | Edea | [Orphanage](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597690.png) |
 | 0xe7 | Cid  | [Orphanage](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597691.png) |
+| 0x58 | ??? | Missing Person |
+| 0xf2 | ??? | Edea's House - Playroom |
 
 ## Seaside Station
 
@@ -207,29 +212,29 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 
 | ID     | Opponent       | Location            |
 | :---:     |    :----:      | :---    |
-| 0xde      | Odine             | [Originally in palace - all over later](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597693.png) |
-| 0x6e/0xda | First Aide        | [In the first room with Odine. He's the guy you talk to for Occult Fan IV. ID is 0xda when he has Phoenix](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597694A.png)<br>- [He also appears here](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597694B.png) |
-| 0x70      | Bored Guard       | [In front of Laguna's office/room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597695.png) |
-| 0x77      | Guard             | [In front of palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597713.png) |
-| 0xc6      | Aide              | [In front of the palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597696.png) |
-| 0x71      | Aide              | [East of the palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597710.png) |
-| 0xc2      | Aide              | [West of the palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597697.png) |
-| 0xbe      | Aide              | [Near the dog](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597698.png) |
-| 0x74      | Guard             | [Overpass](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597699.png) |
-| 0xc0      | Aide              | [Overpass](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597700.png) |
-| 0x75      | Aide              | [Near the entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597701.png) |
-| 0xbf      | Guard             | [Near the entrance - is near palace later](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597702.png) |
-| 0x76      | Guard             | [Shopping mall](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597703.png) |
-| 0xc4      | Guard             | [Walking around...](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597704.png) |
-| 0xc5      | Aide              | [Walking near the mall](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597705.png) |
-| 0x72      | Guard             | [In front of path to Odine's lab](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597706.png) |
-| 0x73      | Odine's Assistant | [Odine's lab](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597707.png) |
-| 0x6f      | Aide              | [Near a save point](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597708.png) |
-| 0xc1      | Guard             | [In front of airstation on first visit](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597709.png) |
-| 0xc7      | Aide              | ["Right Side" screen](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597711.png) |
-| 0xc3      | Aide              | [Highway](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597712.png) |
-| 0xb5      | Guard             | [In front of palace when encounters are possible](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597719.png) |
-| 0xe8      | Laguna            | [Presidential Palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597720.png) |
+| 0xde | Odine             | [Originally in palace - all over later](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597693.png) |
+| 0x6e | First Aide        | [In the first room with Odine. He's the guy you talk to for Occult Fan IV.](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597694A.png)<br>- [He also appears here](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597694B.png) |
+| 0x70 | Bored Guard       | [In front of Laguna's office/room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597695.png) |
+| 0x77 | Guard             | [In front of palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597713.png) |
+| 0xc6 | Aide              | [In front of the palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597696.png) |
+| 0x71 | Aide              | [East of the palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597710.png) |
+| 0xc2 | Aide              | [West of the palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597697.png) |
+| 0xbe | Aide              | [Near the dog](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597698.png) |
+| 0x74 | Guard             | [Overpass](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597699.png) |
+| 0xc0 | Aide              | [Overpass](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597700.png) |
+| 0x75 | Aide              | [Near the entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597701.png) |
+| 0xbf | Guard             | [Near the entrance - is near palace later](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597702.png) |
+| 0x76 | Guard             | [Shopping mall](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597703.png) |
+| 0xc4 | Guard             | [Walking around...](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597704.png) |
+| 0xc5 | Aide              | [Walking near the mall](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597705.png) |
+| 0x72 | Guard             | [In front of path to Odine's lab](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597706.png) |
+| 0x73 | Odine's Assistant | [Odine's lab](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597707.png) |
+| 0x6f | Aide              | [Near a save point](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597708.png) |
+| 0xc1 | Guard             | [In front of airstation on first visit](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597709.png) |
+| 0xc7 | Aide              | ["Right Side" screen](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597711.png) |
+| 0xc3 | Aide              | [Highway](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597712.png) |
+| 0xb5 | Guard             | [In front of palace when encounters are possible](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597719.png) |
+| 0xe8 | Laguna            | [Presidential Palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597720.png) |
 
 ## Lunar Base
 
@@ -251,3 +256,28 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | 0xd5   | Joker                    | [Ragnarok on Disc 4](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597725.png)  |
 | 0x86   | Spade                    | [Ragnarok on Disc 4](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597726.png)  |
 | 0xca   | Master King/Quistis      | [Ragnarok on Disc 4<br>- Must be in your party](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597727.png) |
+
+## Rewards and Drops
+
+| ID     | Source                 | Location     |
+| :---:   |    :----:                | :---  |
+| 0xcc | Reward given by Chocobo | Chocobo Sanctuary |
+| 0xce | Reward given by Zone | White SeeD Ship |
+| 0xcf | Dropped by Ifrit | Fire Cavern |
+| 0xd1 | Dropped by Minotaur | Tomb of the Unknown King |
+| 0xd2 | Dropped by Sacred | Tomb of the Unknown King |
+| 0xd4 | Dropped by Diablos | Magical Lamp |
+| 0xd6 | Dropped by Odin | Centra Ruins |
+| 0xd8 | Dropped by Cerberus | Galbadia Garden |
+| 0xdb | Dropped by Bahamut | Deep Sea Research Facility |
+| 0xdd | Dropped by Ultima Weapon | Deep Sea Research Facility |
+
+## QoC Quest
+
+| ID     | Opponent                 | Location     |
+| :---:   |    :----:                | :---  |
+| 0xc8 | Guy on Bench         | Balamb Garden |
+| 0xda | Presidential Aide    | Esthar |
+| 0xdc | Pub Owner            | Timber |
+| 0xdf | Man in Black         | Deling City |
+| 0xe3 | Flo                  | Fisherman's Horizon |
