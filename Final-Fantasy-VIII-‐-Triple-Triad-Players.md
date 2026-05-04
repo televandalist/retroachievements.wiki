@@ -1,6 +1,6 @@
 **There are many spoilers on this page so you shouldn't view it unless you have played through the game before.**
 
-This page contains screenshots of all characters you can challenge in Triple Triad.
+This is currently the most complete list of Triple Triad players in FFVIII.
 
 ## Balamb Garden
 
