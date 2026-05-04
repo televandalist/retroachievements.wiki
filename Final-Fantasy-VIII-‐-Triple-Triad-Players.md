@@ -246,7 +246,7 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | 0x1d   | Operator       | [Control Room<br>- Appears later at Lunar Gate](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597717.png)            |
 | 0xd9   | Piet           | [Lunar Base - Can't miss 'em<br>- Appears later at Crash Site](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597716.png)         |
 | 0xe0   | Ellone         | [Lunar Base - Upstairs in her room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597718.png)<br>- Make sure you play against her in TT before actually talking to her  |
-| 0x30   | Guard Outside  | You need to try to play him 3-4 times before he finally sneaks off with you. |
+| 0x30   | Guard Outside  | [You need to try to play him 3-4 times before he finally sneaks off with you](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597714.png) |
 
 ## Ragnarok
 
