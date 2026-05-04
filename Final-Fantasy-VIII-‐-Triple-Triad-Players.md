@@ -4,6 +4,8 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 
 ## Balamb Garden
 
+| ID     | Opponent       | Location            |
+| :---:     |    :----:      | :---    |
 | 0x20 | Wandering Male Student | [2F - Hallway](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597562A.png) |
 | 0x84 | Male Student (Sibling) | [2F - will occasionally be replaced by his sister](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597576.png) |
 | 0x84 | Female Student (Sibling) | [2F - will occasionally be replaced by her brother](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597644.png) |
