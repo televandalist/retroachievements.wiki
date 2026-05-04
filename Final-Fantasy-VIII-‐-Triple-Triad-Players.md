@@ -137,9 +137,10 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 
 | ID     | Opponent       | Location            |
 | :---:     |    :----:      | :---    |
-| 0x61 / 0x64 | Master Fisherman         | [His fishing spot when 0x64](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597647.png)<br>- He also appears on the screen with his pupil during his quest, which his when his ID is 0x61. |
+| 0x61 | Master Fisherman | [His fishing spot](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597647.png) |
 | 0x62 | Familiar Face #3                | [Near the railing](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597648.png) |
 | 0x63 | Grease Monkey                   | [In his house](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597649.png) |
+| 0x64 | Master Fisherman | On the screen with his pupil during his quest, which his when his ID is 0x61 |
 | 0x2f | Kid near girl playing with cats | [Area where you fight the boss](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597650.png) |
 | 0x79 | Martine                         | [Outside of the mayor's house, sitting near the sun panels](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597651.png) |
 | 0xcd | Mayor Dobe                      | [Mayor's Residence](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597652.png) |
@@ -157,7 +158,6 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | 0x5d | Hotel Owner    | [Hotel after examining cash register](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597976.png) |
 | 0x5f | Garden Student | [Outside hotel](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597663.png) |
 | 0x59 | Shop Owner     | Use the shop. Playing a game is an option. |
-| 0x60 | ???            | Missing Person |
 
 ## Shumi Village
 
@@ -201,8 +201,6 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | :---:     |    :----:      | :---    |
 | 0x78 | Edea | [Orphanage](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597690.png) |
 | 0xe7 | Cid  | [Orphanage](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597691.png) |
-| 0x58 | ??? | Missing Person |
-| 0xf2 | ??? | Edea's House - Playroom |
 
 ## Seaside Station
 
@@ -309,8 +307,11 @@ The following IDs show a location when used as a rare card's location, but have 
 | 0x55 | White SeeD Ship | Total mystery. I think it's a bug. |
 | 0x56 | White SeeD Ship | Total mystery. I think it's a bug. |
 | 0x57 | White SeeD Ship | Total mystery. I think it's a bug. |
+| 0x58 | Edea's House | No clue. |
+| 0x60 | Winhill Village | Nope. |
 | 0x6a | Shumi Village | I think this was meant for the Shumi Elder since he shares an ID with one of the Ultima drawpoint guards. |
 | 0x89 | Balamb Garden - Front Gate | No idea |
+| 0xf2 | Edea's House - Playroom | Okay? |
 | 0xf3 | Balamb - Alcauld Plains | I believe this is a world map location and is probably a bug. |
 | 0xf6 | Trabia Garden - Garage | Okay then... |
 | 0xfa | Shumi Village - Residence | No idea |
