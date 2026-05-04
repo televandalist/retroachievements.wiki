@@ -10,7 +10,7 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | 0x1f | Female Student wearing shorts | [1F - Usually runs up to someone in front of the stairs by the elevator](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597563.png) | 1,2 | Balamb |
 | 0x20 | Wandering Male Student | [2F - Hallway](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597562A.png) | 1,2,3 | Balamb |
 | 0x21 | Athletic Student | [1F - Hanging around outside](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597564.png) | 1,2,3,4 | Balamb |
-| 0x22 | Female Student | [1F - Leaving the library](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597565.png)<br>  - She appears later leaving the Quad |  | 1,2,3 | Balamb |
+| 0x22 | Female Student | [1F - Leaving the library](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597565.png)<br>  - She appears later leaving the Quad | 1,2,3 | Balamb |
 | 0x23 | Dr. Kadowaki | [1F - Infirmary](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597566.png) | 1,2,3,4,5 | Balamb |
 | 0x24 | He Who Keeps the Gate | [1F - The Gatekeeper... so he's at the gate...](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597567.png) | 1,2,3 | Balamb |
 | 0x25 | Dark-skinned Male Student | [1F - Library Hallway](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597582.png)<br> - [He is later seen hanging around 2F](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597643.png) | 1,2,3 | Balamb |
@@ -47,14 +47,14 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 
 | ID | Opponent | Location | Card Levels | Rules |
 | :---: | :----: | :--- | :----: | :----: |
-| 0x36 | Random woman | [Walking around the gas station](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597583.png)<br>- She later appears at the train station |  | 1,3,4 | Balamb |
+| 0x36 | Random woman | [Walking around the gas station](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597583.png)<br>- She later appears at the train station | 1,3,4 | Balamb |
 | 0x37 | Big Bad Rascal | [All over, but usually the Dincht Residence](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597586.png) | 1,2,3,4,5 | Balamb |
 | 0x39 | Train station worker | [In front of train station](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597584.png) | 1,2 | Balamb |
 | 0x3a | Student skipping class | [Crouching by harbor](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597585.png) | 1,2,4,5 | NONE |
 | 0x3b | Woman with the dog | [Near the harbor](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597587.png) | 1,2,3,4,5 | Balamb |
 | 0x3c | Apron Guy | [Harbor](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597871.png) |  | FH |
-| 0x9a | Galbadian soldier | [At the harbor during the lockdown](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597675.png)<br>  - Only available during the lockdown |  | 1,2,4,5 | Galbadia |
-| 0xd7 | Hotel Owner's Daughter | [Their home](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597977.png)<br>  - Must do the Big Bad Rascal sidequest that also allows you to leave town. |  | 4,5 | Balamb |
+| 0x9a | Galbadian soldier | [At the harbor during the lockdown](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597675.png)<br>  - Only available during the lockdown | 1,2,4,5 | Galbadia |
+| 0xd7 | Hotel Owner's Daughter | [Their home](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597977.png)<br>  - Must do the Big Bad Rascal sidequest that also allows you to leave town. | 4,5 | Balamb |
 | 0xd7 | Hotel Owner | [Outside hotel](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597676.png) | 4,5 | Balamb |
 | 0xe4 | Ma Dincht | [Dincht Residence](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597589.png) | 1,2,4,5 | Balamb |
 
@@ -63,7 +63,7 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | ID | Opponent | Location | Card Levels | Rules |
 | :---: | :----: | :--- | :----: | :----: |
 | 0x4b | Dark-skinned Bikini Woman | [Outside Timber Maniacs](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597594.png) | 1 | Galbadia |
-| 0x4c | Pub Owner | [Legend has it that he's in the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597604.png)<br>- Has the ID 0xdc when in possession of the Doomtrain card |  |  |  |
+| 0x4c | Pub Owner | [Legend has it that he's in the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597604.png)<br>- Has the ID 0xdc when in possession of the Doomtrain card |  | Galbadia |
 | 0x4d | Hotel Woman | [Looking at the train set](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597600.png) | 4 | Galbadia |
 | 0x4e | Excited Boy | [Near the train tracks](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597596.png) | 1 | Galbadia |
 | 0x4f | The drunk | [Alley behind the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597603.png) | 1,2,3 | Galbadia |
@@ -102,7 +102,7 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | :---: | :----: | :--- | :----: | :----: |
 | 0x0a | 1st "Mecha" Student | [At the entrance when you arrive](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597619A.png)<br> - [Appears in a classroom after leaving this screen](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597619B.png) |  | Galbadia |
 | 0x0b | 2nd "Mecha" Student | [At the entrance when you arrive](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597620A.png)<br> - [Appears in a classroom after leaving this screen](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597620B.png) |  | Galbadia |
-| 0x0c | Female Student | [Near the entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597621.png)<br> - She is also occasionally near where Cerberus appears later |  |  | Galbadia |
+| 0x0c | Female Student | [Near the entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597621.png)<br> - She is also occasionally near where Cerberus appears later |  | Galbadia |
 | 0x0d | Guard | [At the skating/hockey rink](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597624.png) |  | Galbadia |
 | 0x0e | Male Student | [Near the entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597622.png) |  | Galbadia |
 | 0x0f | Female Student | [In a classroom](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597623.png) |  | Galbadia |
@@ -115,10 +115,10 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | :---: | :----: | :--- | :----: | :----: |
 | 0x12 | Station Staff | [Near the trains](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597627.png) | 1,2,4 | Galbadia |
 | 0x13 | Random woman... | [Walking around the arch](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597628.png) | 1,2 | Galbadia |
-| 0x14 | Old Man | [Sitting on a bench](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597629.png)<br> - Has same dialogue as the old woman. |  | 1,2,3 | Galbadia |
-| 0x15 | Old Woman | [Sometimes sitting on the same bench, sometimes walking around](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597630.png)<br> - Sometimes she's sitting, sometimes she's walking around. |  | 1,2,3 | Galbadia |
+| 0x14 | Old Man | [Sitting on a bench](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597629.png)<br> - Has same dialogue as the old woman. | 1,2,3 | Galbadia |
+| 0x15 | Old Woman | [Sometimes sitting on the same bench, sometimes walking around](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597630.png)<br> - Sometimes she's sitting, sometimes she's walking around. | 1,2,3 | Galbadia |
 | 0x16 | Visitor from FH | [Arcade District](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597634.png) | 1,2,3,4 | FH |
-| 0x17 | Man in Black | [Arcade District](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597633.png)<br> - Has the ID 0xdf when in possession of the Kiros card. |  |  |  |
+| 0x17 | Man in Black | [Arcade District](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597633.png)<br> - Has the ID 0xdf when in possession of the Kiros card. |  |  |
 | 0x18 | Some nameless NPC | [Across the street from man in black](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597631.png) | 1,2,3,4 | Galbadia |
 | 0x54 | Woman in hotel | [Hotel lounge](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597632.png) | 1 | Galbadia |
 | 0xe5 | General Caraway | [Caraway's Mansion](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597638.png) | 1,2,3,4 | Galbadia |
@@ -127,9 +127,9 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 
 | ID | Opponent | Location | Card Levels | Rules |
 | :---: | :----: | :--- | :----: | :----: |
-| 0x28 | Prisoner on Floor 11 | [Floor 11 cell](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597637.png)<br> - Shares an ID with Zell later in BG. |  |  | Galbadia |
-| 0x29 | Prisoner on Floor 5 | [Floor 5 cell](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597635.png)<br> - Shares an ID with the guy standing next to Spade later in BG. |  |  | Galbadia |
-| 0x2a | Prisoner on Floor 10 | [Floor 10 cell](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597636.png)<br> - Shares an ID with a student that is apparently on 2F of BG. |  |  | Galbadia |
+| 0x28 | Prisoner on Floor 11 | [Floor 11 cell](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597637.png)<br> - Shares an ID with Zell later in BG. |  | Galbadia |
+| 0x29 | Prisoner on Floor 5 | [Floor 5 cell](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597635.png)<br> - Shares an ID with the guy standing next to Spade later in BG. |  | Galbadia |
+| 0x2a | Prisoner on Floor 10 | [Floor 10 cell](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597636.png)<br> - Shares an ID with a student that is apparently on 2F of BG. |  | Galbadia |
 
 ## Fisherman's Horizon
 
@@ -140,7 +140,7 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | 0x61 | Master Fisherman | [His fishing spot](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597647.png) |  | FH |
 | 0x62 | Familiar Face #3 | [Near the railing](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597648.png) | 1,4,5,6 | FH |
 | 0x63 | Grease Monkey | [In his house](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597649.png) | 1,2,4,6 | FH |
-| 0x64 | Master Fisherman | On the screen with his pupil during his quest, which his when his ID is 0x61 |  |  | FH |
+| 0x64 | Master Fisherman | On the screen with his pupil during his quest, which his when his ID is 0x61 |  | FH |
 | 0x79 | Martine | [Outside of the mayor's house, sitting near the sun panels](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597651.png) | 1,2,3,4,5,6,7 | FH |
 | 0xcd | Mayor Dobe | [Mayor's Residence](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597652.png) | 1,2,4,5,6 | FH |
 
@@ -148,7 +148,7 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 
 | ID | Opponent | Location | Card Levels | Rules |
 | :---: | :----: | :--- | :----: | :----: |
-| 0x59 | Shop Owner | Use the shop. Playing a game is an option. |  | 1,2,4 | Centra
+| 0x59 | Shop Owner | Use the shop. Playing a game is an option. | 1,2,4 | Centra |
 | 0x5a | Bench Man | [Sitting on a bench](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597659.png) | 1,3,5 | Centra |
 | 0x5b | Vase Man | [Northern building](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597660.png) | 3,4,5 | Centra |
 | 0x5c | Not Raine | [2F of the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597661.png) | 1,3,4 | Centra |
@@ -169,13 +169,13 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | 0x69 | Attendant | [Elder's home](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597673.png) | 1,2,4,6,7 | Trabia |
 | 0x6b | Villager | [Outside near inn](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597669.png) | 1,2,5,6 | Trabia |
 | 0x6c | Draw Point Guard #2 | [Entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597666.png) | 1,2,4,5,6,7 | Trabia |
-| 0x6d | Draw Point Guard #3 | [Entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597667.png)<br>- Weirdly shares an ID with the elder. |  | 1,2,4,6 | Trabia |
+| 0x6d | Draw Point Guard #3 | [Entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597667.png)<br>- Weirdly shares an ID with the elder. | 1,2,4,6 | Trabia |
 
 ## Chocobo Forest
 
 | ID | Opponent | Location | Card Levels | Rules |
 | :---: | :----: | :--- | :----: | :----: |
-| 0x3e | ChocoBoy | [Forest of Solitude](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597674.png)<br>- Doesn't seem like you can play against him after you get a Chocobo there. |  | 1,2,3,5 | Trabia |
+| 0x3e | ChocoBoy | [Forest of Solitude](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597674.png)<br>- Doesn't seem like you can play against him after you get a Chocobo there. | 1,2,3,5 | Trabia |
 
 ## Trabia Garden, Sort Of...
 
@@ -239,10 +239,10 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | ID | Opponent | Location | Card Levels | Rules |
 | :---: | :----: | :--- | :----: | :----: |
 | 0x30 | Guard Outside | [You need to try to play him 3-4 times before he finally sneaks off with you](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597714.png) |  | Lunar |
-| 0x1c | Medical Staff | [Medical Staff](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597715.png) |  | Lunar |
-| 0x1d | Operator | [Control Room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597717.png)<br> - Appears later at Lunar Gate |  |  | Lunar |
-| 0xd9 | Piet | [Lunar Base - Can't miss 'em](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597716.png)<br>- Appears later at Crash Site |  |  | Lunar |
-| 0xe0 | Ellone | [Lunar Base - Upstairs in her room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597718.png)<br>- Make sure you play against her in TT before actually talking to her |  |  | Lunar |
+| 0x1c | Medical Staff | [Medical Staff](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597715.png) | Lunar |
+| 0x1d | Operator | [Control Room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597717.png)<br> - Appears later at Lunar Gate |  | Lunar |
+| 0xd9 | Piet | [Lunar Base - Can't miss 'em](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597716.png)<br>- Appears later at Crash Site |  | Lunar |
+| 0xe0 | Ellone | [Lunar Base - Upstairs in her room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597718.png)<br>- Make sure you play against her in TT before actually talking to her |  | Lunar |
 
 ## Ragnarok
 
