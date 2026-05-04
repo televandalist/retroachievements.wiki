@@ -298,24 +298,25 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 
 ## Unknown
 The following IDs show a location when used as a rare card's location, but have not been found (by me):
-| ID     | Location Shown | Notes |
-| :---:   |    :----:   | :---  |
-| 0x2a | Balamb Garden - 2F | Same ID as the floor 10 prisoner in Galbadia D-District Prison |
-| 0x38 | Balamb Station Yard | Not a clue... I thought maybe the hotel clerk since there's a guy at the beginning of the game talking about how she's good at cards. |
-| 0x55 | White SeeD Ship | Total mystery. I think it's a bug. |
-| 0x56 | White SeeD Ship | Total mystery. I think it's a bug. |
-| 0x57 | White SeeD Ship | Total mystery. I think it's a bug. |
-| 0x58 | Edea's House | No clue. |
-| 0x60 | Winhill Village | Nope. |
-| 0x6a | Shumi Village | I think this was meant for the Shumi Elder since he shares an ID with one of the Ultima drawpoint guards. |
-| 0x89 | Balamb Garden - Front Gate | No idea |
-| 0xf2 | Edea's House - Playroom | Okay? |
-| 0xf3 | Balamb - Alcauld Plains | I believe this is a world map location and is probably a bug. |
-| 0xf6 | Trabia Garden - Garage | Okay then... |
-| 0xfa | Shumi Village - Residence | No idea |
-| 0xfb | Balamb Garden - Alcauld Plains | Again? |
-| 0xfe | Ragnarok - Passenger Seat | This one drives me insane |
-| 0xff | Balamb Garden - Alcauld Plains | Again? |
+| ID     | Location Shown | Notes | RA Leaderboard |
+| :---:   |    :----:   | :---  | :--- |
+| 0x1f | Balamb Garden - 2F | Same ID as the girl in shorts. Could be her. | [Missing Persons Report 03](https://retroachievements.org/leaderboardinfo.php?i=139078) |
+| 0x2a | Balamb Garden - 2F | Same ID as the floor 10 prisoner in Galbadia D-District Prison | [Missing Persons Report 04](https://retroachievements.org/leaderboardinfo.php?i=139079) |
+| 0x38 | Balamb Station Yard | Not a clue... I thought maybe the hotel clerk since there's a guy at the beginning of the game talking about how she's good at cards. | [Missing Persons Report 02](https://retroachievements.org/leaderboardinfo.php?i=139077)
+| 0x55 | White SeeD Ship | Total mystery. I think it's a bug. | [Missing Persons Report 13](https://retroachievements.org/leaderboardinfo.php?i=139088)|
+| 0x56 | White SeeD Ship | Total mystery. I think it's a bug. | [Missing Persons Report 14](https://retroachievements.org/leaderboardinfo.php?i=139089)|
+| 0x57 | White SeeD Ship | Total mystery. I think it's a bug. | [Missing Persons Report 15](https://retroachievements.org/leaderboardinfo.php?i=139090)|
+| 0x58 | Edea's House | No clue. | [Missing Persons Report 06](https://retroachievements.org/leaderboardinfo.php?i=139081) |
+| 0x60 | Winhill Village | Nope. | [Missing Persons Report 08](https://retroachievements.org/leaderboardinfo.php?i=139083) |
+| 0x6a | Shumi Village | I think this was meant for the Shumi Elder since he shares an ID with one of the Ultima drawpoint guards. | [Missing Persons Report 05](https://retroachievements.org/leaderboardinfo.php?i=139080)
+| 0x89 | Balamb Garden - Front Gate | No idea | [Missing Persons Report 17](https://retroachievements.org/leaderboardinfo.php?i=139092) |
+| 0xf2 | Edea's House - Playroom | Okay? | |
+| 0xf3 | Balamb - Alcauld Plains | I believe this is a world map location and is probably a bug. | |
+| 0xf6 | Trabia Garden - Garage | Okay then... | |
+| 0xfa | Shumi Village - Residence | No idea | |
+| 0xfb | Balamb Garden - Alcauld Plains | Again? | |
+| 0xfe | Ragnarok - Passenger Seat | This one drives me insane | |
+| 0xff | Balamb Garden - Alcauld Plains | Again? | |
 
 ## Blank IDs
 The following IDs show nothing when used as a rare card's location:
