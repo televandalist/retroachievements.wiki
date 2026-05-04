@@ -4,100 +4,100 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 
 ## Balamb Garden
 
-- [Wandering Male Student on 2F](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597562A.png)
-- [Male Student Talking to Female Student on 2F](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597576.png)
-- [Female Student Talking to Male or Female Student on 2F](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597577.png)
-- [Female Student Who Is Better Than Her Brother](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597644.png)
-- [Male Student Who Says TT Is Popular Among SeeD](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597575.png)
-- [Student In Shorts](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597563.png)
-- [Young Boy Running Around](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597579.png)
-- [Student on bench](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597569A.png)
+| 0x |  | [Wandering Male Student on 2F](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597562A.png)
+| 0x |  | [Male Student Talking to Female Student on 2F](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597576.png)
+| 0x |  | [Female Student Talking to Male or Female Student on 2F](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597577.png)
+| 0x |  | [Female Student Who Is Better Than Her Brother](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597644.png)
+| 0x |  | [Male Student Who Says TT Is Popular Among SeeD](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597575.png)
+| 0x |  | [Student In Shorts](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597563.png)
+| 0x |  | [Young Boy Running Around](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597579.png)
+| 0x |  | [Student on bench](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597569A.png)
   - [Dialogue eventually changes](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597569B.png)
-- [Female student leaving the library](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597565.png)
+| 0x |  | [Female student leaving the library](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597565.png)
   - She appears later leaving the Quad
-- [Male student entering the library](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597582.png)
-- [Male student in first room of the library](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597571.png)
-- [Pigtails](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597572.png)
-- [Crouching student](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597573.png)
-- [Female student in second room of the library](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597574.png)
-- [Trio by the garage or dorms](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597568.png)
-- [Cafeteria lady](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597570.png)
-- [Trepe Groupie #1](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597580.png)
-- [Friend of Trepe Groupie #1](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597581.png)
-- [Blonde student leaving infirmary](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597578.png)
+| 0x |  | [Male student entering the library](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597582.png)
+| 0x |  | [Male student in first room of the library](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597571.png)
+| 0x |  | [Pigtails](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597572.png)
+| 0x |  | [Crouching student](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597573.png)
+| 0x |  | [Female student in second room of the library](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597574.png)
+| 0x |  | [Trio by the garage or dorms](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597568.png)
+| 0x |  | [Cafeteria lady](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597570.png)
+| 0x |  | [Trepe Groupie #1](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597580.png)
+| 0x |  | [Friend of Trepe Groupie #1](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597581.png)
+| 0x |  | [Blonde student leaving infirmary](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597578.png)
   - Later appears in the main area and shares the "popular among SeeD" quote with the other student.
-- [Dr. Kadowaki](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597566.png)
-- [Gatekeeper](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597567.png)
-- [Athletic student hanging around outside](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597564.png)
-- [Trepe Groupie #2 or #3](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597588.png)
-- [Headmaster Cid](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597590.png)
-- [Jack](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597639.png)
-- [Joker](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597640.png)
-- [Club Knight](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597641.png)
-- [Princess Diamond](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597642.png)
-- [Loitering Student](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597643.png)
-- [Student next to Spade](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597645.png)
-- [Spade](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597646.png)
-- [Heart/Xu](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597654.png)
-- [Master King/Quistis](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597655.png)
-- [Nida](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597656.png)
-- [Student on 3F](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597657.png)
-- [Zell](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597677.png)
-- [Shumi Traveler](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597689.png)
+| 0x |  | [Dr. Kadowaki](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597566.png)
+| 0x |  | [Gatekeeper](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597567.png)
+| 0x |  | [Athletic student hanging around outside](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597564.png)
+| 0x |  | [Trepe Groupie #2 or #3](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597588.png)
+| 0x |  | [Headmaster Cid](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597590.png)
+| 0x |  | [Jack](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597639.png)
+| 0x |  | [Joker](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597640.png)
+| 0x |  | [Club Knight](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597641.png)
+| 0x |  | [Princess Diamond](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597642.png)
+| 0x |  | [Loitering Student](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597643.png)
+| 0x |  | [Student next to Spade](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597645.png)
+| 0x |  | [Spade](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597646.png)
+| 0x |  | [Heart/Xu](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597654.png)
+| 0x |  | [Master King/Quistis](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597655.png)
+| 0x |  | [Nida](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597656.png)
+| 0x |  | [Student on 3F](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597657.png)
+| 0x |  | [Zell](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597677.png)
+| 0x |  | [Shumi Traveler](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597689.png)
 
 ## Balamb
 
-- [Queen of Cards](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597728.png)
-- [Woman at gas station](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597583.png)
-  - She later appears at the train station
-- [Train station worker](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597584.png)
-- [Student skipping class](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597585.png)
-- [Woman with the dog](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597587.png)
-- [Big Bad Rascal](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597586.png)
-- [Ma Dincht](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597589.png)
-- [Galbadian soldier](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597675.png)
-  - Only available during the lockdown
-- [Hotel Owner's Daughter](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597977.png)
-  - Must do the Big Bad Rascal sidequest that also allows you to leave town.
-- [Hotel Owner](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597676.png)
-- [Guy wearing an apron](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597871.png)
+| ID     | Opponent       | Location            |
+| :---:     |    :----:      | :---    |
+| 0x36 | Random woman | [Walking around the gas station](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597583.png)<br>- She later appears at the train station
+| 0x39 | Train station worker | [In front of train station](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597584.png)
+| 0x3a | Student skipping class | [Crouching by harbor](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597585.png)
+| 0x3b | Woman with the dog | [Near the harbor](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597587.png)
+| 0x37 | Big Bad Rascal | [All over, but usually the Dincht Residence](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597586.png)
+| 0xe4 | Ma Dincht | [Dincht Residence](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597589.png)
+| 0x9a | Galbadian soldier | [At the harbor during the lockdown](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597675.png)<br>  - Only available during the lockdown
+| 0xd7 | Hotel Owner's Daughter | [Their home](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597977.png)<br>  - Must do the Big Bad Rascal sidequest that also allows you to leave town.
+| 0xd7 | Hotel Owner | [Outside hotel](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597676.png)
+| 0x3c | Apron Guy | [Harbor](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597871.png)
 
 ## Timber
 
-- [Watts](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597591.png)
-- [Old lady near pet shop](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597592.png)
-- [Guy in white jacket](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597593.png)
-- [Woman outside Timber Maniacs](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597594.png)
-- [Jane](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597595.png)
-- [Boy near the train tracks](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597596.png)
-- [Girl in home near the train tracks](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597597.png)
-- [Woman in red near the train tracks](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597598.png)
-- [Guy looking over the railing](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597599.png)
-- [Woman in the hotel](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597600.png)
-- [Woman near the entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597601.png)
-- [Guard at the entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597602.png)
-- [The drunk](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597603.png)
-- [Pub owner](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597604.png)
-- [Guard outside the TV station](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597605.png)
+| ID     | Opponent       | Location            |
+| :---:     |    :----:      | :---    |
+| 0xc9 | Watts | [At the Timber Owls' base aka the train](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597591.png) |
+| 0x50 | Old lady | [Near the pet shop](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597592.png) |
+| 0xa1 | Guy in white jacket | [Outside near where you meet Watts](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597593.png) |
+| 0x4b | Dark-skinned Bikini Woman | [Outside Timber Maniacs](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597594.png) |
+| 0x53 | Jane | [On the bench](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597595.png) |
+| 0x4e | Excited Boy | [Near the train tracks](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597596.png) |
+| 0xa0 | Depressed Female | [In the home near the train tracks](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597597.png) |
+| 0xa4 | Woman in Red | [Near the train tracks](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597598.png) |
+| 0xa2 | The guy who is probably a perv | [Looking over the railing](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597599.png) |
+| 0x4d | Hotel Woman | [Looking at the train set](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597600.png) |
+| 0x51 | Random Woman | [Right outside the hotel](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597601.png) |
+| 0x52 | Guard | [Town entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597602.png) |
+| 0x4f | The drunk | [Alley behind the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597603.png) |
+| 0x4c | Pub Owner | [Legend has it that he's in the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597604.png)<br>- Has the ID 0xdc when in possession of the Doomtrain card |
+| 0xa3 | Guard | [Outside the TV station after you leave](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597605.png) |
 
 
 ## Dollet
 
-- [Rent-a-Car Woman](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597606.png)
-- [Man wandering around the boats](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597607.png)
-  - Enter from the southwest
-- [Woman with man in wheelchair](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597608.png)
-  - Enter from the north
-- [Man near the kids playing](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597609.png)
-- [Kid on the beach](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597610.png)
-- [Queen of Cards' son](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597611.png)
-- [Woman outside of the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597612.png)
-- [Waiter](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597613.png)
-- [Old man upstairs in the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597614.png)
-- [Pub owner](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597615.png)
-- [Woman walking around by the guy with a new car](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597616.png)
-- [Man near the fountain](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597617.png)
-- [Woman in the hotel](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597618.png)
+| ID     | Opponent       | Location            |
+| :---:     |    :----:      | :---    |
+| 0x4a | Rent-a-Car Woman | [Town entrance](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597606.png) |
+| 0xa9 | Woman with the man in the wheelchair | [Near the boats when you enter this screen from the north](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597608.png) |
+| 0xa9 | Man wandering around the boats | [Near the boats when you enter this screen from the southwest](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597607.png) |
+| 0x49 | Man walking around | [Near the save point](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597609.png) |
+| 0xa6 | Kid playing on the beach | [Lapin Beach](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597610.png) |
+| 0x48 | Queen of Cards' son | [Depressed at home because his mom obviously neglects him](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597611.png) |
+| 0xa7 | Woman outside the pub | [Believe it or not, right outside the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597612.png) |
+| 0x47 | Waiter | [In the pub, you get to him via an unseen opening near the stairs](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597613.png) |
+| 0x45 | Old Man | [Upstairs in the pub](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597614.png) |
+| 0xd0 | Pub owner | [In the pub or in his hideout](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597615.png) |
+| 0xa8 | Woman walking around | [Near the guy with a new car](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597616.png) |
+| 0x46 | Man near the fountain | [Town Square](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597617.png) |
+| 0xa5 | Woman in hotel | [Hotel, top of the first screen](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597618.png) |
 
 ## Galbadia Garden
 
@@ -240,7 +240,7 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | 0xb5 | Guard             | [In front of palace when encounters are possible](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597719.png) |
 | 0xe8 | Laguna            | [Presidential Palace](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597720.png) |
 
-## Lunar Base
+## Lunar Base and Lunar Gate
 
 | ID     | Opponent       | Location            |
 | :---:   |    :----:      | :---    |
@@ -248,6 +248,7 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | 0x1d   | Operator       | [Control Room<br>- Appears later at Lunar Gate](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597717.png)            |
 | 0xd9   | Piet           | [Lunar Base - Can't miss 'em<br>- Appears later at Crash Site](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597716.png)         |
 | 0xe0   | Ellone         | [Lunar Base - Upstairs in her room](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597718.png)<br>- Make sure you play against her in TT before actually talking to her  |
+| 0x30   | Guard Outside  | You need to try to play him 3-4 times before he finally sneaks off with you. |
 
 ## Ragnarok
 
@@ -285,3 +286,112 @@ This page contains screenshots of all characters you can challenge in Triple Tri
 | 0xdc | Pub Owner            | Timber |
 | 0xdf | Man in Black         | Deling City |
 | 0xe3 | Flo                  | Fisherman's Horizon |
+
+## Others
+
+| ID     | Opponent                 | Location     |
+| :---:   |    :----:                | :---  |
+| 0x01 | Queen of Cards | [Balamb](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597728.png) |
+| 0x01 | Queen of Cards | Deling City |
+| 0x01 | Queen of Cards | Shumi Village |
+| 0x01 | Queen of Cards | Winhill |
+| 0x01 | Queen of Cards | Dollet |
+| 0x01 | Queen of Cards | FH |
+| 0x01 | Queen of Cards | Lunar Gate |
+| 0x01 | Queen of Cards | Esthar |
+| 0x01 | Queen of Cards | Crash Site (Disc 4 only) |
+| 0xf0 | Squall | Everywhere |
+
+## Unknown
+The following IDs show a location when used as a rare card's location, but have not been found (by me):
+| ID     | Location Shown | Notes |
+| :---:   |    :----:   | :---  |
+| 0x2a | Balamb Garden - 2F | Same ID as the floor 10 prisoner in Galbadia D-District Prison |
+| 0x38 | Balamb Station Yard | Not a clue... I thought maybe the hotel clerk since there's a guy at the beginning of the game talking about how she's good at cards. |
+| 0x55 | White SeeD Ship | Total mystery. I think it's a bug. |
+| 0x56 | White SeeD Ship | Total mystery. I think it's a bug. |
+| 0x57 | White SeeD Ship | Total mystery. I think it's a bug. |
+| 0x6a | Shumi Village | I think this was meant for the Shumi Elder since he shares an ID with one of the Ultima drawpoint guards. |
+| 0x89 | Balamb Garden - Front Gate | No idea |
+| 0xf3 | Balamb - Alcauld Plains | I believe this is a world map location and is probably a bug. |
+| 0xf6 | Trabia Garden - Garage | Okay then... |
+| 0xfa | Shumi Village - Residence | No idea |
+| 0xfb | Balamb Garden - Alcauld Plains | Again? |
+| 0xfe | Ragnarok - Passenger Seat | This one drives me insane |
+| 0xff | Balamb Garden - Alcauld Plains | Again? |
+
+## Blank IDs
+The following IDs show nothing when used as a rare card's location:
+
+| ID     | Opponent                 | Location     |
+| :---:   |    :----:                | :---  |
+| 0x02 | N/A | N/A |
+| 0x03 | N/A | N/A |
+| 0x04 | N/A | N/A |
+| 0x05 | N/A | N/A |
+| 0x06 | N/A | N/A |
+| 0x07 | N/A | N/A |
+| 0x08 | N/A | N/A |
+| 0x09 | N/A | N/A |
+| 0x1a | N/A | N/A |
+| 0x1b | N/A | N/A |
+| 0x2c | N/A | N/A |
+| 0x2e | N/A | N/A |
+| 0x31 | N/A | N/A |
+| 0x3c | N/A | N/A |
+| 0x7a | N/A | N/A |
+| 0x7b | N/A | N/A |
+| 0x7c | N/A | N/A |
+| 0x7d | N/A | N/A |
+| 0x7e | N/A | N/A |
+| 0x7f | N/A | N/A |
+| 0x80 | N/A | N/A |
+| 0x81 | N/A | N/A |
+| 0x8c | N/A | N/A |
+| 0x8d | N/A | N/A |
+| 0x8e | N/A | N/A |
+| 0x8f | N/A | N/A |
+| 0x90 | N/A | N/A |
+| 0x91 | N/A | N/A |
+| 0x92 | N/A | N/A |
+| 0x93 | N/A | N/A |
+| 0x94 | N/A | N/A |
+| 0x95 | N/A | N/A |
+| 0x9b | N/A | N/A |
+| 0x9c | N/A | N/A |
+| 0x9d | N/A | N/A |
+| 0x9e | N/A | N/A |
+| 0x9f | N/A | N/A |
+| 0xaa | N/A | N/A |
+| 0xab | N/A | N/A |
+| 0xac | N/A | N/A |
+| 0xad | N/A | N/A |
+| 0xae | N/A | N/A |
+| 0xaf | N/A | N/A |
+| 0xb0 | N/A | N/A |
+| 0xb1 | N/A | N/A |
+| 0xb2 | N/A | N/A |
+| 0xb3 | N/A | N/A |
+| 0xb6 | N/A | N/A |
+| 0xb7 | N/A | N/A |
+| 0xb8 | N/A | N/A |
+| 0xb9 | N/A | N/A |
+| 0xba | N/A | N/A |
+| 0xbb | N/A | N/A |
+| 0xbc | N/A | N/A |
+| 0xbd | N/A | N/A |
+| 0xe9 | N/A | N/A |
+| 0xea | N/A | N/A |
+| 0xeb | N/A | N/A |
+| 0xec | N/A | N/A |
+| 0xed | N/A | N/A |
+| 0xee | N/A | N/A |
+| 0xef | N/A | N/A |
+| 0xf1 | N/A | N/A |
+| 0xf4 | N/A | N/A |
+| 0xf5 | N/A | N/A |
+| 0xf8 | N/A | N/A |
+| 0xf9 | N/A | N/A |
+| 0xfc | N/A | N/A |
+| 0xfd | N/A | N/A |
+
