@@ -6,7 +6,7 @@ This is currently the most complete list of Triple Triad players in FFVIII.
 
 | ID | Opponent | Location | Card Levels | Rules |
 | :---: | :----: | :--- | :----: | :----: |
-| 0x1e | Male Student | [3F - Hanging around later in the game](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597657.png) |  | Balamb |
+| 0x1e | Male Student | [3F - Hanging around later in the game](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597657.png) | 1,2,3,4,5,6 | Balamb |
 | 0x1f | Female Student wearing shorts | [1F - Usually runs up to someone in front of the stairs by the elevator](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597563.png) | 1,2 | Balamb |
 | 0x20 | Wandering Male Student | [2F - Hallway](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597562A.png) | 1,2,3 | Balamb |
 | 0x21 | Athletic Student | [1F - Hanging around outside](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/TT/597564.png) | 1,2,3,4 | Balamb |
