@@ -258,43 +258,43 @@ This is currently the most complete list of Triple Triad players in FFVIII.
 
 ## Rewards and Drops
 
-|  ID     | Source                 | Location      |
-|  :---:   |    :----:                | :---   |
-|  0xcc | Reward given by Chocobo | Chocobo Sanctuary  |
-|  0xce | Reward given by Zone | White SeeD Ship  |
-|  0xcf | Dropped by Ifrit | Fire Cavern  |
-|  0xd1 | Dropped by Minotaur | Tomb of the Unknown King  |
-|  0xd2 | Dropped by Sacred | Tomb of the Unknown King  |
-|  0xd4 | Dropped by Diablos | Magical Lamp  |
-|  0xd6 | Dropped by Odin | Centra Ruins  |
-|  0xd8 | Dropped by Cerberus | Galbadia Garden  |
-|  0xdb | Dropped by Bahamut | Deep Sea Research Facility  |
-|  0xdd | Dropped by Ultima Weapon | Deep Sea Research Facility  |
+| ID     | Source                 | Location      |
+| :---:   |    :----:                | :---   |
+| 0xcc | Reward given by Chocobo | Chocobo Sanctuary  |
+| 0xce | Reward given by Zone | White SeeD Ship  |
+| 0xcf | Dropped by Ifrit | Fire Cavern  |
+| 0xd1 | Dropped by Minotaur | Tomb of the Unknown King  |
+| 0xd2 | Dropped by Sacred | Tomb of the Unknown King  |
+| 0xd4 | Dropped by Diablos | Magical Lamp  |
+| 0xd6 | Dropped by Odin | Centra Ruins  |
+| 0xd8 | Dropped by Cerberus | Galbadia Garden  |
+| 0xdb | Dropped by Bahamut | Deep Sea Research Facility  |
+| 0xdd | Dropped by Ultima Weapon | Deep Sea Research Facility  |
 
 ## QoC Quest
 
-|  ID     | Opponent                 | Location      |
-|  :---:   |    :----:                | :---   |
-|  0xc8 | Guy on Bench         | Balamb Garden  |
-|  0xda | Presidential Aide    | Esthar  |
-|  0xdc | Pub Owner            | Timber  |
-|  0xdf | Man in Black         | Deling City  |
-|  0xe3 | Flo                  | Fisherman's Horizon  |
+| ID     | Opponent                 | Location      |
+| :---:   |    :----:                | :---   |
+| 0xc8 | Guy on Bench         | Balamb Garden  |
+| 0xda | Presidential Aide    | Esthar  |
+| 0xdc | Pub Owner            | Timber  |
+| 0xdf | Man in Black         | Deling City  |
+| 0xe3 | Flo                  | Fisherman's Horizon  |
 
 ## Others
 
-|  ID     | Opponent                 | Location      |
-|  :---:   |    :----:                | :---   |
-|  0x01 | Queen of Cards | [Balamb](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/Screenshots%20-%20Triple%20Triad%20Players/597728.png)  |
-|  0x01 | Queen of Cards | Deling City  |
-|  0x01 | Queen of Cards | Shumi Village  |
-|  0x01 | Queen of Cards | Winhill  |
-|  0x01 | Queen of Cards | Dollet  |
-|  0x01 | Queen of Cards | FH  |
-|  0x01 | Queen of Cards | Lunar Gate  |
-|  0x01 | Queen of Cards | Esthar  |
-|  0x01 | Queen of Cards | Crash Site (Disc 4 only)  |
-|  0xf0 | Squall | Everywhere  |
+| ID     | Opponent                 | Location      |
+| :---:  |    :----:                | :---   |
+| 0x01 | Queen of Cards | [Balamb](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/Screenshots%20-%20Triple%20Triad%20Players/597728.png)  |
+| 0x01 | Queen of Cards | Deling City  |
+| 0x01 | Queen of Cards | Shumi Village  |
+| 0x01 | Queen of Cards | Winhill  |
+| 0x01 | Queen of Cards | Dollet  |
+| 0x01 | Queen of Cards | FH  |
+| 0x01 | Queen of Cards | Lunar Gate  |
+| 0x01 | Queen of Cards | Esthar  |
+| 0x01 | Queen of Cards | Crash Site (Disc 4 only)  |
+| 0xf0 | Squall | Everywhere  |
 
 ## Unknown
 
