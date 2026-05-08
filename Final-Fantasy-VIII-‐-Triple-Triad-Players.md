@@ -258,43 +258,43 @@ This is currently the most complete list of Triple Triad players in FFVIII.
 
 ## Rewards and Drops
 
-|  ID      |  Source                  |  Location      |
-|  :---:    |     :----:                 |  :---   |
-|  0xcc  |  Reward given by Chocobo  |  Chocobo Sanctuary  |
-|  0xce  |  Reward given by Zone  |  White SeeD Ship  |
-|  0xcf  |  Dropped by Ifrit  |  Fire Cavern  |
-|  0xd1  |  Dropped by Minotaur  |  Tomb of the Unknown King  |
-|  0xd2  |  Dropped by Sacred  |  Tomb of the Unknown King  |
-|  0xd4  |  Dropped by Diablos  |  Magical Lamp  |
-|  0xd6  |  Dropped by Odin  |  Centra Ruins  |
-|  0xd8  |  Dropped by Cerberus  |  Galbadia Garden  |
-|  0xdb  |  Dropped by Bahamut  |  Deep Sea Research Facility  |
-|  0xdd  |  Dropped by Ultima Weapon  |  Deep Sea Research Facility  |
+|  ID     | Source                 | Location      |
+|  :---:   |    :----:                | :---   |
+|  0xcc | Reward given by Chocobo | Chocobo Sanctuary  |
+|  0xce | Reward given by Zone | White SeeD Ship  |
+|  0xcf | Dropped by Ifrit | Fire Cavern  |
+|  0xd1 | Dropped by Minotaur | Tomb of the Unknown King  |
+|  0xd2 | Dropped by Sacred | Tomb of the Unknown King  |
+|  0xd4 | Dropped by Diablos | Magical Lamp  |
+|  0xd6 | Dropped by Odin | Centra Ruins  |
+|  0xd8 | Dropped by Cerberus | Galbadia Garden  |
+|  0xdb | Dropped by Bahamut | Deep Sea Research Facility  |
+|  0xdd | Dropped by Ultima Weapon | Deep Sea Research Facility  |
 
 ## QoC Quest
 
-|  ID      |  Opponent                  |  Location      |
-|  :---:    |     :----:                 |  :---   |
-|  0xc8  |  Guy on Bench          |  Balamb Garden  |
-|  0xda  |  Presidential Aide     |  Esthar  |
-|  0xdc  |  Pub Owner             |  Timber  |
-|  0xdf  |  Man in Black          |  Deling City  |
-|  0xe3  |  Flo                   |  Fisherman's Horizon  |
+|  ID     | Opponent                 | Location      |
+|  :---:   |    :----:                | :---   |
+|  0xc8 | Guy on Bench         | Balamb Garden  |
+|  0xda | Presidential Aide    | Esthar  |
+|  0xdc | Pub Owner            | Timber  |
+|  0xdf | Man in Black         | Deling City  |
+|  0xe3 | Flo                  | Fisherman's Horizon  |
 
 ## Others
 
-|  ID      |  Opponent                  |  Location      |
-|  :---:    |     :----:                 |  :---   |
-|  0x01  |  Queen of Cards  |  [Balamb](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/Screenshots%20-%20Triple%20Triad%20Players/597728.png)  |
-|  0x01  |  Queen of Cards  |  Deling City  |
-|  0x01  |  Queen of Cards  |  Shumi Village  |
-|  0x01  |  Queen of Cards  |  Winhill  |
-|  0x01  |  Queen of Cards  |  Dollet  |
-|  0x01  |  Queen of Cards  |  FH  |
-|  0x01  |  Queen of Cards  |  Lunar Gate  |
-|  0x01  |  Queen of Cards  |  Esthar  |
-|  0x01  |  Queen of Cards  |  Crash Site (Disc 4 only)  |
-|  0xf0  |  Squall  |  Everywhere  |
+|  ID     | Opponent                 | Location      |
+|  :---:   |    :----:                | :---   |
+|  0x01 | Queen of Cards | [Balamb](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/Screenshots%20-%20Triple%20Triad%20Players/597728.png)  |
+|  0x01 | Queen of Cards | Deling City  |
+|  0x01 | Queen of Cards | Shumi Village  |
+|  0x01 | Queen of Cards | Winhill  |
+|  0x01 | Queen of Cards | Dollet  |
+|  0x01 | Queen of Cards | FH  |
+|  0x01 | Queen of Cards | Lunar Gate  |
+|  0x01 | Queen of Cards | Esthar  |
+|  0x01 | Queen of Cards | Crash Site (Disc 4 only)  |
+|  0xf0 | Squall | Everywhere  |
 
 ## Unknown
 
@@ -302,23 +302,23 @@ The following IDs show a location when used as a rare card's location, but have 
 
 |  ID      |  Location Shown  |  Notes  |  RA Leaderboard  |
 |  :---:    |     :----:    |  :---   |  :---  |
-|  0x1f  |  Balamb Garden - 2F  |  Same ID as the girl in shorts. Could be her.  |  [Missing Persons Report 03](https://retroachievements.org/leaderboardinfo.php?i=139078)  |
-|  0x2a  |  Balamb Garden - 2F  |  Same ID as the floor 10 prisoner in Galbadia D-District Prison  |  [Missing Persons Report 04](https://retroachievements.org/leaderboardinfo.php?i=139079)  |
-|  0x38  |  Balamb Station Yard  |  Not a clue... I thought maybe the hotel clerk since there's a guy at the beginning of the game talking about how she's good at cards.  |  [Missing Persons Report 02](https://retroachievements.org/leaderboardinfo.php?i=139077) |
-|  0x55  |  White SeeD Ship  |  Total mystery. I think it's a bug.  |  [Missing Persons Report 13](https://retroachievements.org/leaderboardinfo.php?i=139088) |
-|  0x56  |  White SeeD Ship  |  Total mystery. I think it's a bug.  |  [Missing Persons Report 14](https://retroachievements.org/leaderboardinfo.php?i=139089) |
-|  0x57  |  White SeeD Ship  |  Total mystery. I think it's a bug.  |  [Missing Persons Report 15](https://retroachievements.org/leaderboardinfo.php?i=139090) |
-|  0x58  |  Edea's House  |  No clue.  |  [Missing Persons Report 06](https://retroachievements.org/leaderboardinfo.php?i=139081)  |
-|  0x60  |  Winhill Village  |  Nope.  |  [Missing Persons Report 08](https://retroachievements.org/leaderboardinfo.php?i=139083)  |
-|  0x6a  |  Shumi Village  |  I think this was meant for the Shumi Elder since he shares an ID with one of the Ultima drawpoint guards.  |  [Missing Persons Report 05](https://retroachievements.org/leaderboardinfo.php?i=139080)
-|  0x89  |  Balamb Garden - Front Gate  |  No idea  |  [Missing Persons Report 17](https://retroachievements.org/leaderboardinfo.php?i=139092)  |
-|  0xf2  |  Edea's House - Playroom  |  Okay?  |   |
-|  0xf3  |  Balamb - Alcauld Plains  |  I believe this is a world map location and is probably a bug.  |   |
-|  0xf6  |  Trabia Garden - Garage  |  Okay then...  |   |
-|  0xfa  |  Shumi Village - Residence  |  No idea  |   |
-|  0xfb  |  Balamb Garden - Alcauld Plains  |  Again?  |   |
-|  0xfe  |  Ragnarok - Passenger Seat  |  This one drives me insane  |   |
-|  0xff  |  Balamb Garden - Alcauld Plains  |  Again?  |   |
+| 0x1f | Balamb Garden - 2F  |  Same ID as the girl in shorts. Could be her. | [Missing Persons Report 03](https://retroachievements.org/leaderboardinfo.php?i=139078)  |
+| 0x2a | Balamb Garden - 2F | Same ID as the floor 10 prisoner in Galbadia D-District Prison | [Missing Persons Report 04](https://retroachievements.org/leaderboardinfo.php?i=139079)  |
+| 0x38 | Balamb Station Yard | Not a clue... I thought maybe the hotel clerk since there's a guy at the beginning of the game talking about how she's good at cards. | [Missing Persons Report 02](https://retroachievements.org/leaderboardinfo.php?i=139077) |
+| 0x55 | White SeeD Ship | Total mystery. I think it's a bug. | [Missing Persons Report 13](https://retroachievements.org/leaderboardinfo.php?i=139088) |
+| 0x56 | White SeeD Ship | Total mystery. I think it's a bug. | [Missing Persons Report 14](https://retroachievements.org/leaderboardinfo.php?i=139089) |
+| 0x57 | White SeeD Ship | Total mystery. I think it's a bug. | [Missing Persons Report 15](https://retroachievements.org/leaderboardinfo.php?i=139090) |
+| 0x58 | Edea's House | No clue. | [Missing Persons Report 06](https://retroachievements.org/leaderboardinfo.php?i=139081)  |
+| 0x60 | Winhill Village | Nope. | [Missing Persons Report 08](https://retroachievements.org/leaderboardinfo.php?i=139083)  |
+| 0x6a | Shumi Village | I think this was meant for the Shumi Elder since he shares an ID with one of the Ultima drawpoint guards. | [Missing Persons Report 05](https://retroachievements.org/leaderboardinfo.php?i=139080)
+| 0x89 | Balamb Garden - Front Gate | No idea | [Missing Persons Report 17](https://retroachievements.org/leaderboardinfo.php?i=139092)  |
+| 0xf2 | Edea's House - Playroom | Okay? |  |
+| 0xf3 | Balamb - Alcauld Plains | I believe this is a world map location and is probably a bug. |  |
+| 0xf6 | Trabia Garden - Garage | Okay then... |  |
+| 0xfa | Shumi Village - Residence | No idea |  |
+| 0xfb | Balamb Garden - Alcauld Plains | Again? |  |
+| 0xfe | Ragnarok - Passenger Seat | This one drives me insane |  |
+| 0xff | Balamb Garden - Alcauld Plains | Again? |  |
 
 ## Blank IDs
 
@@ -326,72 +326,72 @@ The following IDs show nothing when used as a rare card's location:
 
 |  ID      |  Opponent                  |  Location      |
 |  :---:    |     :----:                 |  :---   |
-|  0x02  |  N/A  |  N/A  |
-|  0x03  |  N/A  |  N/A  |
-|  0x04  |  N/A  |  N/A  |
-|  0x05  |  N/A  |  N/A  |
-|  0x06  |  N/A  |  N/A  |
-|  0x07  |  N/A  |  N/A  |
-|  0x08  |  N/A  |  N/A  |
-|  0x09  |  N/A  |  N/A  |
-|  0x1a  |  N/A  |  N/A  |
-|  0x1b  |  N/A  |  N/A  |
-|  0x2c  |  N/A  |  N/A  |
-|  0x2e  |  N/A  |  N/A  |
-|  0x31  |  N/A  |  N/A  |
-|  0x3c  |  N/A  |  N/A  |
-|  0x7a  |  N/A  |  N/A  |
-|  0x7b  |  N/A  |  N/A  |
-|  0x7c  |  N/A  |  N/A  |
-|  0x7d  |  N/A  |  N/A  |
-|  0x7e  |  N/A  |  N/A  |
-|  0x7f  |  N/A  |  N/A  |
-|  0x80  |  N/A  |  N/A  |
-|  0x81  |  N/A  |  N/A  |
-|  0x8c  |  N/A  |  N/A  |
-|  0x8d  |  N/A  |  N/A  |
-|  0x8e  |  N/A  |  N/A  |
-|  0x8f  |  N/A  |  N/A  |
-|  0x90  |  N/A  |  N/A  |
-|  0x91  |  N/A  |  N/A  |
-|  0x92  |  N/A  |  N/A  |
-|  0x93  |  N/A  |  N/A  |
-|  0x94  |  N/A  |  N/A  |
-|  0x95  |  N/A  |  N/A  |
-|  0x9b  |  N/A  |  N/A  |
-|  0x9c  |  N/A  |  N/A  |
-|  0x9d  |  N/A  |  N/A  |
-|  0x9e  |  N/A  |  N/A  |
-|  0x9f  |  N/A  |  N/A  |
-|  0xaa  |  N/A  |  N/A  |
-|  0xab  |  N/A  |  N/A  |
-|  0xac  |  N/A  |  N/A  |
-|  0xad  |  N/A  |  N/A  |
-|  0xae  |  N/A  |  N/A  |
-|  0xaf  |  N/A  |  N/A  |
-|  0xb0  |  N/A  |  N/A  |
-|  0xb1  |  N/A  |  N/A  |
-|  0xb2  |  N/A  |  N/A  |
-|  0xb3  |  N/A  |  N/A  |
-|  0xb6  |  N/A  |  N/A  |
-|  0xb7  |  N/A  |  N/A  |
-|  0xb8  |  N/A  |  N/A  |
-|  0xb9  |  N/A  |  N/A  |
-|  0xba  |  N/A  |  N/A  |
-|  0xbb  |  N/A  |  N/A  |
-|  0xbc  |  N/A  |  N/A  |
-|  0xbd  |  N/A  |  N/A  |
-|  0xe9  |  N/A  |  N/A  |
-|  0xea  |  N/A  |  N/A  |
-|  0xeb  |  N/A  |  N/A  |
-|  0xec  |  N/A  |  N/A  |
-|  0xed  |  N/A  |  N/A  |
-|  0xee  |  N/A  |  N/A  |
-|  0xef  |  N/A  |  N/A  |
-|  0xf1  |  N/A  |  N/A  |
-|  0xf4  |  N/A  |  N/A  |
-|  0xf5  |  N/A  |  N/A  |
-|  0xf8  |  N/A  |  N/A  |
-|  0xf9  |  N/A  |  N/A  |
-|  0xfc  |  N/A  |  N/A  |
-|  0xfd  |  N/A  |  N/A  |
+| 0x02 | N/A | N/A |
+| 0x03 | N/A | N/A |
+| 0x04 | N/A | N/A |
+| 0x05 | N/A | N/A |
+| 0x06 | N/A | N/A |
+| 0x07 | N/A | N/A |
+| 0x08 | N/A | N/A |
+| 0x09 | N/A | N/A |
+| 0x1a | N/A | N/A |
+| 0x1b | N/A | N/A |
+| 0x2c | N/A | N/A |
+| 0x2e | N/A | N/A |
+| 0x31 | N/A | N/A |
+| 0x3c | N/A | N/A |
+| 0x7a | N/A | N/A |
+| 0x7b | N/A | N/A |
+| 0x7c | N/A | N/A |
+| 0x7d | N/A | N/A |
+| 0x7e | N/A | N/A |
+| 0x7f | N/A | N/A |
+| 0x80 | N/A | N/A |
+| 0x81 | N/A | N/A |
+| 0x8c | N/A | N/A |
+| 0x8d | N/A | N/A |
+| 0x8e | N/A | N/A |
+| 0x8f | N/A | N/A |
+| 0x90 | N/A | N/A |
+| 0x91 | N/A | N/A |
+| 0x92 | N/A | N/A |
+| 0x93 | N/A | N/A |
+| 0x94 | N/A | N/A |
+| 0x95 | N/A | N/A |
+| 0x9b | N/A | N/A |
+| 0x9c | N/A | N/A |
+| 0x9d | N/A | N/A |
+| 0x9e | N/A | N/A |
+| 0x9f | N/A | N/A |
+| 0xaa | N/A | N/A |
+| 0xab | N/A | N/A |
+| 0xac | N/A | N/A |
+| 0xad | N/A | N/A |
+| 0xae | N/A | N/A |
+| 0xaf | N/A | N/A |
+| 0xb0 | N/A | N/A |
+| 0xb1 | N/A | N/A |
+| 0xb2 | N/A | N/A |
+| 0xb3 | N/A | N/A |
+| 0xb6 | N/A | N/A |
+| 0xb7 | N/A | N/A |
+| 0xb8 | N/A | N/A |
+| 0xb9 | N/A | N/A |
+| 0xba | N/A | N/A |
+| 0xbb | N/A | N/A |
+| 0xbc | N/A | N/A |
+| 0xbd | N/A | N/A |
+| 0xe9 | N/A | N/A |
+| 0xea | N/A | N/A |
+| 0xeb | N/A | N/A |
+| 0xec | N/A | N/A |
+| 0xed | N/A | N/A |
+| 0xee | N/A | N/A |
+| 0xef | N/A | N/A |
+| 0xf1 | N/A | N/A |
+| 0xf4 | N/A | N/A |
+| 0xf5 | N/A | N/A |
+| 0xf8 | N/A | N/A |
+| 0xf9 | N/A | N/A |
+| 0xfc | N/A | N/A |
+| 0xfd | N/A | N/A |
