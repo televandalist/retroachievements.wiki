@@ -197,7 +197,7 @@ This is currently the most complete list of Triple Triad players in FFVIII.
 
 | ID | Opponent | Location | Card Levels | Rules |
 | :---: | :----: | :--- | :----: | :----: |
-| 0x78 | Edea | [Orphanage](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/Screenshots%20-%20Triple%20Triad%20Players/597690.png) |  | Centra |
+| 0xe6 | Edea | [Orphanage](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/Screenshots%20-%20Triple%20Triad%20Players/597690.png) |  | Centra |
 | 0xe7 | Cid | [Orphanage](https://raw.githubusercontent.com/televandalist/retroachievements/refs/heads/main/Achievement%20Backups/Sony%20-%20PlayStation/Final%20Fantasy%20VIII/Screenshots%20-%20Triple%20Triad%20Players/597691.png) |  | - Balamb<br>- Centra (Disc 3) |
 
 ## Seaside Station
